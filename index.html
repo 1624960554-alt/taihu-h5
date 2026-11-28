@@ -1,0 +1,479 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>水下“护林员”｜苏州太湖胥湖湾</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#092d43;color:#fff7dc;font:16px/1.65 "Microsoft YaHei",sans-serif}button{font:inherit;cursor:pointer;color:inherit}button:focus-visible{outline:2px solid #fff;outline-offset:4px}h1,h2,h3{font-family:"Songti SC",STSong,SimSun,serif;line-height:1.15;margin:.2em 0}h1{font-size:clamp(46px,8vw,116px);letter-spacing:-.05em}h2{font-size:clamp(32px,5vw,79px)}h3{font-size:29px}p{margin:.55em 0}.scroll{display:flex;height:100svh;overflow:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.page{position:relative;flex:0 0 100%;min-width:0;isolation:isolate;overflow:hidden;scroll-snap-align:start;display:flex;align-items:center;padding:5vh 7vw 13vh}.scene{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-3}.page::after{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,#041e34ee,#08293fb0 34%,transparent 73%),linear-gradient(0deg,#051927bb,transparent 22%);pointer-events:none}.copy{position:relative;z-index:2;width:min(52%,590px);text-shadow:0 2px 9px #061b2c}.kicker{color:#ffdf90;letter-spacing:.18em;font-weight:700}.copy p{max-width:35em}.gold{color:#ffdf90}.pill{display:inline-block;border:1px solid #ffe3a4;border-radius:99px;background:#073745e8;padding:6px 15px;min-height:44px}.nav{position:fixed;z-index:10;bottom:max(7px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:3px;background:#082838ef;border:1px solid #f9d89080;border-radius:26px;padding:3px 6px;white-space:nowrap;max-width:98vw;overflow:auto}.nav button{border:0;background:none;padding:6px 10px;min-height:40px;border-radius:20px;font-size:13px}.nav button[aria-current=true]{background:#ffde91;color:#173745}.bird{position:absolute;left:-18%;top:var(--y);width:var(--w);animation:fly var(--t) linear infinite;animation-delay:var(--d);pointer-events:none;filter:drop-shadow(0 3px 8px #f4d578)}@keyframes fly{0%{transform:translate(0,12vh) rotate(-8deg)}40%{transform:translate(54vw,-3vh) rotate(3deg) scale(.82)}100%{transform:translate(127vw,-14vh) rotate(-7deg) scale(.62)}}.boat{position:absolute;right:4%;bottom:16%;width:47%;animation:bob 4s ease-in-out infinite}.boat.go{animation:sail 3s ease-in-out}@keyframes bob{50%{transform:translateY(-7px) rotate(-2deg)}}@keyframes sail{45%{transform:translateX(-21vw) rotate(-4deg)}75%{transform:translateX(-10vw) rotate(2deg)}}.figure{position:absolute;bottom:12%;max-height:76%;object-fit:contain;filter:drop-shadow(0 8px 13px #031a2b90)}.zhu{right:8%;max-width:29%}.wang{right:9%;max-width:42%}.hot{position:absolute;z-index:3;min-height:44px}.people-hot{right:8%;bottom:15%}.plant-hot{right:21%;bottom:27%;background:#184b36}.coffee-hot{right:18%;bottom:20%;background:#553a2c}.lights{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 72% 45%,#e2f89e39,transparent 35%);animation:light 5s alternate infinite}@keyframes light{to{transform:translate(-12%,4%) scale(1.14);opacity:.25}}.stats{display:flex;gap:clamp(14px,4vw,58px);margin:10px 0}.stats strong{display:block;color:#ffdf90;font:700 clamp(34px,6vw,78px)/1.1 Georgia,serif}.hint{display:none}.status{position:absolute;bottom:12%;left:7%;color:#ffdf90}.dialog{width:min(470px,92vw);max-height:89svh;overflow:auto;border:1px solid #f3ce87;border-radius:21px;background:#0a3441;color:#fff7dc;padding:22px}.dialog::backdrop{background:#001827bc}.dialog img{display:block;max-height:26svh;max-width:70%;margin:auto}.dialog .pill{float:right}.progress{position:fixed;top:0;left:0;height:3px;background:#fedb82;z-index:20;transition:width .25s}
+@media(max-height:430px) and (orientation:landscape){.page{padding-block:3vh 16vh}.copy p{font-size:14px;line-height:1.45}.copy .kicker{font-size:13px}.nav button{min-height:32px;padding:3px 8px}.pill{min-height:40px}}
+@media(orientation:portrait){.page{align-items:flex-start;padding:11vh 7vw 18vh}.copy{width:min(100%,500px)}.page::after{background:linear-gradient(180deg,#051d34d9,transparent 78%),linear-gradient(0deg,#051927ac,transparent 22%)}.hint{display:block;font-size:13px;color:#ffdf90}.zhu{max-width:56%;right:5%;max-height:54%}.wang{max-width:69%;right:0;max-height:49%}.boat{width:76%;bottom:19%}.nav{max-width:94vw}.nav button{padding-inline:8px}.coffee-hot{right:13%}.stats strong{font-size:42px}.bird{width:calc(var(--w)*1.5)}}
+@media(prefers-reduced-motion:reduce){*,*::after{animation:none!important;transition:none!important}.bird{left:var(--x)}}
+.dialog img[hidden]{display:none}.steam{position:absolute;right:26%;bottom:27%;width:28px;height:35px;border-left:3px solid #fffadc;border-radius:50%;opacity:0;pointer-events:none}.page.brew .steam{animation:steam 1.8s ease-out 2}@keyframes steam{30%{opacity:1}100%{opacity:0;transform:translate(10px,-40px) scale(1.4)}}@media(orientation:portrait){.coffee-hot{display:none}} #finale .before{opacity:1;transition:opacity 2.8s ease-in-out}#finale.restored .before{opacity:0}.closing{width:min(54%,600px)}.ending-quote{line-height:1.52}.comparison-note{display:block;margin-top:4px}.phase{position:absolute;right:5%;top:8%;border-radius:20px;background:#082838e8;padding:5px 12px;color:#ffdf90;font-size:14px}@media(max-height:430px) and (orientation:landscape){.closing h2{font-size:clamp(25px,4.2vw,50px)}.comparison-note{font-size:11px}}@media(orientation:portrait){.closing{width:100%;margin-top:8vh}.phase{top:6%}} 
+@keyframes fly{0%{transform:translate(0,2vh) rotate(-8deg)}22%{transform:translate(28vw,calc(-1 * var(--rise,6vh))) rotate(-10deg) scale(.94)}45%{transform:translate(55vw,var(--dip,4vh)) rotate(7deg) scale(.86)}70%{transform:translate(87vw,calc(-.6 * var(--rise,6vh))) rotate(-7deg) scale(.78)}100%{transform:translate(127vw,-2vh) rotate(3deg) scale(.67)}}
+.boat{right:auto;left:var(--stop,48%);width:35%;bottom:24%;scale:-1 1;transition:left 1.7s cubic-bezier(.3,.7,.3,1);animation:bob 4s ease-in-out infinite}.waypoints{position:absolute;right:5%;bottom:14%;display:flex;gap:6px;z-index:3}.waypoints button{background:#0a3346;border:1px solid #e4cc82;border-radius:24px;padding:5px 10px}.waypoints button[aria-current=true]{background:#f9da95;color:#133742}.lead{position:absolute;right:4%;bottom:13%;z-index:4}.journey{position:fixed;width:95px;left:-105px;bottom:27%;z-index:12;pointer-events:none;animation:guide .85s ease-in-out both}.journey.ship{width:140px;scale:-1 1}@keyframes guide{to{transform:translate(117vw,-9vh)}}.ecosystem{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:12px 0}.eco-node{color:#fff5d6;background:#0d3e4c;border:1px solid #b4d9ba;border-radius:17px;padding:7px;min-width:0}.eco-node[aria-pressed=true],.drink[aria-pressed=true]{border-color:#fff0af;background:#295e5c}.eco-art{display:block;width:100%;aspect-ratio:1;background:var(--asset-ecology) var(--pos) center/500% auto no-repeat;animation:drift 2.8s ease-in-out infinite alternate}.eco-chain{color:#ffe6a3;font-weight:700}.ecosystem .eco-node:nth-child(even) .eco-art{animation-delay:-1.7s}@keyframes drift{to{transform:translateY(-5px) rotate(-3deg)}}.diagram{width:min(760px,94vw);background:radial-gradient(ellipse at 50% 0,#225c67,#092d43 75%)}.eco-float{position:absolute;right:6%;top:22%;width:15%;pointer-events:none;animation:drift 3s infinite alternate}.swim{position:absolute;right:-14%;top:57%;width:14%;pointer-events:none;animation:swim 11s linear infinite}.swim.second{top:70%;animation-delay:-6s;width:10%}@keyframes swim{to{transform:translateX(-115vw) translateY(-5vh)}}.village-spark{position:absolute;left:var(--x);top:var(--y);width:8px;height:8px;border-radius:50%;background:#ffdf8a;box-shadow:0 0 14px 4px #ffcf76;animation:drift 2s ease-in-out infinite alternate;animation-delay:var(--d);pointer-events:none}.dialog.profile{width:min(680px,94vw);background:linear-gradient(125deg,#254e51,#092d43 70%)}.dialog.profile .detail-body{display:grid;grid-template-columns:34% 1fr;align-items:center;gap:20px;clear:both}.dialog.profile img{max-width:100%;max-height:57svh;object-fit:contain}.dialog.profile .detail-copy{border-left:1px solid #d8bd7d;padding-left:17px}.dialog.botany{background:linear-gradient(140deg,#285a49,#092e3f)}.dialog.botany img{scale:1.35}.drinks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}.drink{border:1px solid #b9bb8f;border-radius:14px;background:#173e45;padding:5px;min-width:0}.drink-art{display:block;width:100%;aspect-ratio:1;background:var(--asset-drinks) var(--pos) center/300% auto no-repeat}#cafe{align-items:flex-start;padding-top:5vh}#cafe .copy{width:min(38%,410px);background:#072a3bd9;border-radius:16px;padding:12px 15px}#cafe::after{background:linear-gradient(0deg,#0726399e,transparent 25%)}#cafe h2{font-size:clamp(25px,3.4vw,52px)}#cafe .lead{bottom:12%;left:7%;right:auto}
+@media(orientation:portrait){#cafe .copy{width:100%}.boat{width:55%;left:clamp(1%,var(--stop,40%),43%)}.waypoints{bottom:12%}.lead{bottom:20%}.dialog.profile .detail-body{gap:10px}.dialog.profile .detail-copy{padding-left:10px}.ecosystem{gap:5px}.eco-node{font-size:12px}.nav{max-width:96vw}}
+
+.ecosystem .eco-node{position:relative}.ecosystem .eco-node:nth-child(2)::after,.ecosystem .eco-node:nth-child(3)::after{content:"➜";position:absolute;right:-15px;top:39%;color:#ffdb91;z-index:2;text-shadow:0 1px 4px #09323f;pointer-events:none}.ecosystem .eco-node:nth-child(5){border-style:dashed}.dialog[data-mode="coffee"]{background:linear-gradient(155deg,#604634,#162e39 64%)}.dialog[data-mode="coffee"] .drink[aria-pressed=true]{background:#71543b}.dialog .detail-body{clear:both}.page:not(.active) .bird,.page:not(.active) .swim,.page:not(.active) .village-spark{animation-play-state:paused}
+
+.scroll{overflow:hidden;scroll-snap-type:none}.page{padding-bottom:6vh}.rotate{display:none}.unlock[hidden],.delivery[hidden]{display:none!important}.journey{animation-duration:1.65s}.bird{animation-duration:calc(var(--t) * 1.65)}.dive-layer{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:6;animation:descend 1.45s ease-in-out both}.dive-bird{position:absolute;z-index:7;width:14%;left:35%;top:18%;animation:dive-bird 1.4s ease-in-out both;pointer-events:none}@keyframes descend{from{transform:translateY(100%)}to{transform:translateY(0)}}@keyframes dive-bird{to{transform:translate(40vw,65vh) rotate(18deg);opacity:0}}
+.dialog{margin:auto;max-height:calc(100svh - 24px);padding:clamp(12px,3vh,24px);overscroll-behavior:contain}.dialog.profile .detail-body{min-height:min(48svh,300px)}.dialog.profile #detail-image:not([hidden]){display:block;width:100%;max-height:48svh}.dialog.botany #detail-image:not([hidden]){scale:1.25}.dialog[data-mode="food"] .detail-copy>p{display:none}.diagram h3{font-size:clamp(21px,3.7vh,34px)}.ring{position:relative;display:block;height:clamp(135px,48svh,335px);width:min(92%,540px);margin:8px auto}.ring::before{content:"";position:absolute;inset:12% 10%;border:1px dashed #edda9b;border-radius:50%;box-shadow:0 0 22px #9adfac38}.ring-core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);color:#ffdf90;font-weight:700;white-space:nowrap}.ring .eco-node{position:absolute;width:clamp(56px,14svh,102px);aspect-ratio:1;padding:3px;border-radius:50%;display:grid;justify-items:center;align-content:center;transform:translate(-50%,-50%);font-size:clamp(10px,3vh,14px);line-height:1.12}.ring .eco-art{width:64%;height:auto}.ring .eco-node::after{content:none!important}.ring .eco-node:nth-of-type(1){left:16%;top:24%}.ring .eco-node:nth-of-type(2){left:50%;top:11%}.ring .eco-node:nth-of-type(3){left:85%;top:30%}.ring .eco-node:nth-of-type(4){left:76%;top:82%}.ring .eco-node:nth-of-type(5){left:22%;top:81%}.diagram #detail-extra>p{margin:4px 0;font-size:clamp(12px,3.4vh,16px);line-height:1.3}.swim{top:54%;animation:gentle-swim 21s ease-in-out infinite alternate;width:12%;clip-path:inset(0 0 44% 0)}.swim.second{top:67%;animation-delay:-9s}@keyframes gentle-swim{from{transform:translate(-21vw,0)}to{transform:translate(-52vw,-2vh)}}.waypoints button:disabled{opacity:.5;cursor:default}
+#cafe{padding:3vh 4vw;align-items:flex-start}#cafe .copy{width:min(39%,300px);padding:8px 11px;background:#092b3cdb}#cafe .copy p{margin:4px 0}#cafe .copy h2{font-size:clamp(19px,4.8vh,41px)}#cafe .coffee-hot{right:4%;bottom:7%;display:block}.delivery{position:absolute;z-index:8;inset:5% 16%;background:radial-gradient(ellipse,#3e655cfa,#082e40f7 76%);border:1px solid #ecc985;border-radius:20px;display:grid;place-items:center;align-content:center;padding:10px;text-align:center}.delivery .drink-art{width:min(41vh,190px);aspect-ratio:1}.delivery.served .drink-art{animation:serve .85s cubic-bezier(.18,.8,.28,1.2) both}@keyframes serve{from{transform:translate(42vw,25vh) scale(.22);opacity:.35}to{transform:none;opacity:1}}.delivery p{margin:4px 0;color:#ffe8ae}
+.closing{opacity:0;transform:translateY(8px);transition:opacity .85s,transform .85s;pointer-events:none;width:min(60%,670px);padding:clamp(10px,3vh,24px);border-left:2px solid #e6c47d;background:linear-gradient(90deg,#092d43db,transparent)}.theme .closing{opacity:1;transform:none}.closing h2{font-size:clamp(26px,7.5vh,62px);line-height:1.06}.closing .ending-quote{font-size:clamp(13px,3.6vh,21px);line-height:1.53}.comparison-note{position:absolute;right:5%;bottom:3%;color:#f1deae}#compare{position:absolute;right:5%;bottom:10%;z-index:3}
+@media(orientation:portrait){.rotate{display:grid;position:fixed;inset:0;z-index:60;place-content:center;text-align:center;background:#092d43;color:#fff0c2;gap:8px}.rotate strong{font-size:27px}.rotate span{font-size:15px}}
+@media(max-height:380px) and (orientation:landscape){.copy h2{font-size:clamp(22px,8vh,40px)}.copy p{font-size:13px}.closing .ending-quote{font-size:12px}.dialog.profile .detail-body{gap:12px}.dialog.profile p{font-size:13px}}
+.ring .eco-art{aspect-ratio:1}.dialog.profile .detail-body{min-height:0}.dialog .detail-body{padding-block:4px}.dialog .detail-copy p:last-child{margin-bottom:0}.dialog[data-mode="food"] .ring{margin-top:clamp(12px,5vh,22px)}.dialog[data-mode="food"] .detail-extra{clear:both}.page:focus{outline:none}
+.bird{animation-duration:calc(21s + var(--t));animation-timing-function:linear}.journey{animation-duration:2.7s}.journey.ship{animation-duration:3.35s;animation-timing-function:linear}.boat{transition:left 3s cubic-bezier(.25,.55,.35,1)}.dive-layer{animation-duration:2.55s;animation-name:sink}@keyframes sink{0%{transform:translateY(78%) scale(1.14);opacity:0}28%{opacity:.72}100%{transform:none;opacity:1}}.descending>.scene{animation:sink-surface 2.55s ease-in-out both}@keyframes sink-surface{to{transform:translateY(-22%) scale(1.07)}}
+.ring{background:linear-gradient(#0a34483b,#0a344848),var(--asset-scene2) center 67%/cover;border-radius:30% 15% 34% 18% / 24% 30% 16% 32%}.ring::before{inset:15% 12% 12% 8%;border-radius:42% 58% 34% 66% / 56% 31% 69% 44%;transform:rotate(-9deg);border-color:#f5dfa7b0}.ring .eco-node:nth-of-type(1){left:13%;top:32%}.ring .eco-node:nth-of-type(2){left:48%;top:14%}.ring .eco-node:nth-of-type(3){left:83%;top:33%}.ring .eco-node:nth-of-type(4){left:72%;top:80%}.ring .eco-node:nth-of-type(5){left:28%;top:78%}.ring .eco-node{background:#133e46de}.ring-core{display:none}
+.sprout-art{position:absolute;right:1%;top:4%;width:27%;max-height:60%;object-fit:contain;filter:drop-shadow(0 0 12px #dbff948c);pointer-events:none}.dialog.botany #detail-image:not([hidden]){scale:1.58}.dialog.botany{overflow:auto}
+#cafe .copy{background:none;border-radius:0;padding:0;width:min(42%,390px);text-shadow:0 2px 5px #032638,0 0 18px #052932}.coffee-hot{background:#543824}.delivery{inset:auto 20%;top:50%;transform:translateY(-50%);padding:10px 16px 14px}.cup-tray{position:relative}.delivery .drink-art{width:min(42vh,180px)}.delivery.served .drink-art{animation-duration:1.65s}.vapor{position:absolute;left:39%;top:17%;width:15%;height:27%;border-left:3px solid #fff8db;border-radius:50%;opacity:0;filter:blur(1px);pointer-events:none}.vapor.second{left:53%}.delivery.served .vapor{animation:coffee-vapor 2.4s 1.35s ease-out infinite}.delivery.served .second{animation-delay:1.85s}@keyframes coffee-vapor{25%{opacity:.8}100%{transform:translate(-8px,-34px) scale(1.6);opacity:0}}
+.closing h2 span,.closing .ending-quote span,.thanks{display:block}.thanks{color:#ffe39a;margin-top:.65em}.theme .closing h2 span,.theme .closing .ending-quote span,.theme .thanks{animation:waterwords 1.15s ease-out both}.theme .closing h2 span:nth-child(2){animation-delay:.3s}.theme .closing .ending-quote span:nth-child(1){animation-delay:.75s}.theme .closing .ending-quote span:nth-child(2){animation-delay:1.3s}.theme .closing .ending-quote span:nth-child(3){animation-delay:1.95s}.theme .thanks{animation-delay:2.85s}@keyframes waterwords{0%{opacity:0;transform:translate(-8px,8px) skewX(-5deg);filter:blur(4px)}48%{transform:translate(2px,-2px) skewX(2deg)}100%{opacity:1;transform:none;filter:none}}
+.ring .eco-art{aspect-ratio:1}.dialog.profile .detail-body{min-height:0}.dialog .detail-body{padding-block:4px}.dialog .detail-copy p:last-child{margin-bottom:0}.dialog[data-mode="food"] .ring{margin-top:clamp(12px,5vh,22px)}.dialog[data-mode="food"] .detail-extra{clear:both}.page:focus{outline:none}
+[hidden]{display:none!important}.dialog{scrollbar-width:none;position:fixed;inset:0}.dialog::-webkit-scrollbar{display:none}.dialog .pill#close{position:absolute;top:9px;right:10px;z-index:2;min-height:36px;padding:3px 11px}.dialog.profile .detail-body{padding:0 40px 0 0;min-height:0}.dialog.profile img{max-height:52svh}.dialog.diagram{padding-top:15px}.dialog.diagram h3{padding-right:48px}.roll-image,.roll-spindle{position:absolute;z-index:6;inset:0;width:100%;height:100%;pointer-events:none}.roll-image{object-fit:cover;animation:roll-open 2.3s ease-in-out both}.roll-spindle{width:21px;height:100%;background:linear-gradient(90deg,#704c2c,#ebca83,#8d5c34);box-shadow:4px 0 14px #071c29bf;animation:spindle 2.3s ease-in-out both}@keyframes roll-open{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}@keyframes spindle{from{transform:translateX(0)}to{transform:translateX(100vw)}}
+#gulls .bird{animation-duration:var(--slow,34s);animation-delay:var(--offset,-7s)}@keyframes fly{0%{transform:translateX(0) translateY(var(--a,2vh)) rotate(-7deg)}25%{transform:translateX(31vw) translateY(var(--b,-8vh)) rotate(-9deg)}50%{transform:translateX(63vw) translateY(var(--c,4vh)) rotate(5deg)}76%{transform:translateX(94vw) translateY(var(--e,-4vh)) rotate(-5deg)}100%{transform:translateX(128vw) translateY(var(--f,2vh)) rotate(3deg)}}
+#forest.active .copy>*{animation:waterwords 1.35s ease-out both}#forest.active .copy>:nth-child(2){animation-delay:.55s}#forest.active .copy>:nth-child(3){animation-delay:1.25s}#forest.active .copy>:nth-child(4){animation-delay:1.95s}#forest .scene{transform-origin:75% 52%;transition:transform 1.05s ease-in-out}#forest.zoom-eco .scene{transform:scale(1.55)}#forest.zoom-eco::before{content:"";position:absolute;z-index:5;left:69%;top:35%;width:18svh;aspect-ratio:1;border:2px solid #ffe2a0;border-radius:50%;box-shadow:0 0 0 100vmax #05263659,0 0 16px #ffe086;animation:lens 1s ease-out both;pointer-events:none}@keyframes lens{from{transform:scale(.65);opacity:0}to{transform:scale(1.6);opacity:1}}
+.eco-web::before{border:0;box-shadow:none;border-top:1px dashed #f4dfa0;transform:rotate(-10deg);inset:29% 8% 15%}.eco-web .eco-node:nth-of-type(1){left:12%;top:69%}.eco-web .eco-node:nth-of-type(2){left:33%;top:24%}.eco-web .eco-node:nth-of-type(3){left:38%;top:70%}.eco-web .eco-node:nth-of-type(4){left:65%;top:43%}.eco-web .eco-node:nth-of-type(5){left:87%;top:22%}.sediment{position:absolute;right:4%;bottom:5%;color:#e9e1a6;font-size:clamp(10px,2.8vh,13px);background:#133e46ce;padding:2px 6px;border-radius:8px}
+#boat{align-items:flex-start;padding-block:4vh}#boat .copy{width:min(55%,555px)}#boat .copy h2{font-size:clamp(23px,7.4vh,58px)}#boat .copy p{line-height:1.36}#boat .boat{bottom:2%;width:min(34%,52vh);left:var(--stop,3%);transition:left 3.65s ease-in-out;animation:bob 4.8s ease-in-out infinite}#boat-status{position:absolute;z-index:3;left:clamp(3%,var(--stop,3%),70%);bottom:25%;padding:4px 10px;background:#0b3648e8;color:#ffe5a6;border-radius:12px;font-size:clamp(11px,3.5vh,15px);animation:waterwords .6s both}
+.wang-portrait{position:absolute;right:6%;bottom:7%;width:min(43%,74vh);isolation:isolate}.wang-portrait .wang{position:static;display:block;width:100%;max-width:none;max-height:none}.wang-portrait .sprout-art{position:absolute;top:57%;left:57%;width:14%;max-height:none;opacity:0;transform-origin:50% 78%;transition:opacity .6s,transform 1s}.wang-portrait.seen .sprout-art{opacity:1;transform:scale(1.9)}#sprout .copy{width:min(54%,580px)}#sprout .copy .pill{margin:3px 3px 0 0}#to-results{display:table}
+.delivery .drink-art{display:block;width:min(44svh,186px);height:min(44svh,186px);background-repeat:no-repeat;background-size:300% auto;background-position:var(--pos,0%) center}.theme .closing h2 span,.theme .closing .ending-quote span,.theme .thanks{animation-duration:1.75s}.theme .closing h2 span:nth-child(2){animation-delay:.8s}.theme .closing .ending-quote span:nth-child(1){animation-delay:1.7s}.theme .closing .ending-quote span:nth-child(2){animation-delay:2.7s}.theme .closing .ending-quote span:nth-child(3){animation-delay:3.9s}.theme .thanks{animation-delay:5.2s}
+.ring .eco-art{aspect-ratio:1}.dialog.profile .detail-body{min-height:0}.dialog .detail-body{padding-block:4px}.dialog .detail-copy p:last-child{margin-bottom:0}.dialog[data-mode="food"] .ring{margin-top:clamp(12px,5vh,22px)}.dialog[data-mode="food"] .detail-extra{clear:both}.page:focus{outline:none}.delivery .drink-art{position:relative;overflow:hidden;background:none;isolation:isolate}.cup-sheet{position:absolute;top:0;left:0;width:300%;height:100%;max-width:none;object-fit:fill;transform:translateX(var(--slide,0%));pointer-events:none}.ring .eco-art{aspect-ratio:1}.dialog.profile .detail-body{min-height:0}.dialog .detail-body{padding-block:4px}.dialog .detail-copy p:last-child{margin-bottom:0}.dialog[data-mode="food"] .ring{margin-top:clamp(12px,5vh,22px)}.dialog[data-mode="food"] .detail-extra{clear:both}.page:focus{outline:none}
+.lake-map{position:absolute;right:8%;top:16%;width:clamp(132px,21vw,245px);aspect-ratio:1.25;color:#fff4c6;text-align:center;display:grid;place-content:center;z-index:2;text-shadow:0 2px 8px #082638;animation:waterwords 1.4s .8s both}.lake-map small{display:block}.map-water{position:absolute;inset:0;background:radial-gradient(ellipse,#62b4b4c9,#235d79ad 65%,transparent 72%);border:1px solid #ffed9d80;border-radius:47% 53% 64% 36% / 49% 56% 44% 51%;z-index:-1}.map-pin{display:block;justify-self:center;width:14px;height:14px;background:#ffda79;border:2px solid #fff3bd;border-radius:100%;animation:map-pin 2.2s infinite}@keyframes map-pin{to{box-shadow:0 0 0 18px #ffde7400}from{box-shadow:0 0 0 0 #ffde74cc}}.cover-gull{animation-duration:41s}.page.active .copy>*{animation:waterwords 1.3s ease-out both}.page.active .copy>:nth-child(2){animation-delay:.4s}.page.active .copy>:nth-child(3){animation-delay:.87s}.page.active .copy>:nth-child(n+4){animation-delay:1.35s}#forest.active .copy>:nth-child(n+4){animation-delay:1.95s}.dialog[open]{animation:panel-in .68s ease-out both}@keyframes panel-in{from{opacity:0;transform:translateY(12px) scale(.97)}to{opacity:1;transform:none}}#forest .scene{transform-origin:69% 58%}#forest.zoom-eco .scene{transform:scale(1.85)}#forest.zoom-eco::before{left:60%;top:42%}
+.journey.ship{scale:none;left:-160px;animation:ship-right 3.35s linear both}@keyframes ship-right{0%{transform:translate(0,0) scaleX(-1)}28%{transform:translate(34vw,-3vh) rotate(-2deg) scaleX(-1)}65%{transform:translate(79vw,2vh) rotate(1deg) scaleX(-1)}100%{transform:translate(127vw,-4vh) scaleX(-1)}}#boat .boat.arc{animation:boat-arc 3.65s ease-in-out both,bob 4.8s 3.65s ease-in-out infinite}@keyframes boat-arc{0%,100%{translate:0 0}35%{translate:0 -4vh}67%{translate:0 1.2vh}}.boat-controls{position:absolute;z-index:4;left:clamp(3%,var(--stop,3%),70%);bottom:26%;display:grid;justify-items:start;gap:3px;transition:left 3.65s ease-in-out}.boat-controls #boat-status{position:static;margin:0}.boat-controls #sail{background:#0b3a4bee}
+.swim{animation:fish-left 24s linear infinite}.swim.second{animation-delay:-10s}@keyframes fish-left{from{transform:translate(0,1vh)}to{transform:translate(-115vw,-3vh)}}#village{background:#1e5a71}#village.active .scene{animation:flyover 5.1s cubic-bezier(.2,.65,.3,1) both;transform-origin:69% 67%}@keyframes flyover{from{transform:scale(.97) translateY(-4%);filter:saturate(.75) brightness(.78)}to{transform:scale(1.12);filter:none}}.tourists{position:absolute;right:15%;bottom:3%;width:min(19%,27vh);pointer-events:none;opacity:0}#village.active .tourists{animation:tour-walk 12s 2s linear both}@keyframes tour-walk{0%{opacity:0;transform:translateX(-12vw)}15%{opacity:1}65%{opacity:1}100%{opacity:0;transform:translateX(20vw)}}
+#cafe .copy{isolation:isolate}#cafe .copy::before{content:"";position:absolute;z-index:-1;inset:-11px -16px;backdrop-filter:blur(3px) brightness(.82);mask-image:radial-gradient(ellipse,#000 48%,transparent 76%);pointer-events:none}.cafe-actions{position:absolute;display:flex;align-items:center;gap:8px;right:4%;bottom:5%;z-index:5}#cafe .cafe-actions .coffee-hot{position:static;background:#f5d182;color:#153841;font-weight:800;padding:8px 19px;min-height:44px;box-shadow:0 3px 14px #0a293a8e}.delivery.iced .vapor{display:none}
+#finale .before,.drifting-waste{transition:opacity 5.8s ease-in-out}.drifting-waste{position:absolute;inset:0;pointer-events:none;z-index:-1}.restored .drifting-waste{opacity:0}.drifting-waste i{position:absolute;left:var(--x,62%);top:var(--y,52%);width:17px;height:8px;background:#d6cfc2ad;clip-path:polygon(0 22%,83% 0,100% 64%,19% 100%);animation:litter 6s ease-in-out infinite alternate}.drifting-waste i:nth-child(2){--x:78%;--y:60%;background:#7e8e8bbd;animation-delay:-2s}.drifting-waste i:nth-child(3){--x:92%;--y:51%;animation-delay:-4s}.drifting-waste i:nth-child(4){--x:47%;--y:62%;background:#b6a785bd;animation-delay:-1s}@keyframes litter{to{transform:translate(4vw,1vh) rotate(14deg)}}
+
+.map-water{border:0;border-radius:0;inset:7% 12% 19%;background:linear-gradient(140deg,#429594,#92ded0);clip-path:polygon(24% 2%,43% 10%,54% 5%,67% 18%,77% 13%,89% 25%,80% 34%,91% 42%,79% 51%,85% 61%,71% 76%,65% 96%,51% 90%,38% 98%,23% 89%,14% 73%,6% 59%,13% 44%,7% 32%,11% 17%);animation:waterwords 1.9s .3s both}.map-pin{position:relative;left:23%;margin-bottom:3px}.lake-map b,.lake-map small{position:relative;top:8px}.lake-map::before{content:"";position:absolute;inset:-12%;z-index:-2;border:1px solid #f6df9050;border-radius:22px;background:repeating-linear-gradient(90deg,#ffd47819 0 1px,transparent 1px 22px),repeating-linear-gradient(0deg,#ffd47819 0 1px,transparent 1px 22px),#0c3a54ac}#forest.zoom-eco .scene{transform-origin:59% 64%}#forest.zoom-eco::before{left:59%;top:64%;translate:-50% -50%;background:var(--asset-scene2) 61% 71%/650% auto no-repeat}.drifting-waste i:nth-child(4){shape-rendering:auto}.drifting-waste i:nth-child(2){border-radius:50% 46% 39% 28%;clip-path:none}
+.ring .eco-art{aspect-ratio:1}.dialog.profile .detail-body{min-height:0}.dialog .detail-body{padding-block:4px}.dialog .detail-copy p:last-child{margin-bottom:0}.dialog[data-mode="food"] .ring{margin-top:clamp(12px,5vh,22px)}.dialog[data-mode="food"] .detail-extra{clear:both}.page:focus{outline:none}
+#cover .copy .pill{animation:waterwords 1.2s 4.8s both}#cover .lake-map{animation:waterwords 1.45s 2.9s both}.roll-spindle{width:31px}.map-water{clip-path:polygon(22% 24%,29% 14%,33% 8%,38% 9%,38% 22%,44% 27%,50% 22%,47% 12%,49% 7%,62% 0,60% 11%,63% 20%,67% 23%,79% 16%,85% 22%,91% 23%,92% 30%,86% 39%,78% 42%,68% 43%,66% 49%,75% 52%,82% 54%,87% 58%,85% 64%,77% 64%,73% 59%,66% 62%,61% 67%,66% 74%,75% 69%,80% 73%,83% 69%,89% 73%,89% 80%,85% 87%,76% 87%,66% 95%,48% 100%,34% 98%,27% 92%,15% 86%,7% 75%,1% 61%,3% 48%,10% 36%,17% 30%)}#gulls .bird{animation-play-state:running}#gulls .flock-gull{opacity:.92}
+#forest.active .copy>*{animation-duration:1.9s}#forest.active .copy>:nth-child(2){animation-delay:.85s}#forest.active .copy>:nth-child(3){animation-delay:1.85s}#forest.active .copy>:nth-child(n+4){animation-delay:2.95s}.eco-web::before{display:none}.flow-lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.flow-lines path{fill:none;stroke:#ffdf9a;stroke-width:.45;stroke-dasharray:1.6 1.3;animation:flow 4s linear infinite}@keyframes flow{to{stroke-dashoffset:-19}}
+.journey.ship.skiff{animation:skiff-right 6.5s linear both;left:-180px;width:clamp(125px,23vw,225px);bottom:19%}@keyframes skiff-right{0%{transform:translate(0,0)}28%{transform:translate(35vw,-2.8vh) rotate(-2deg)}62%{transform:translate(74vw,1.5vh) rotate(1deg)}100%{transform:translate(calc(100vw + 210px),-2vh)}}
+#boat{padding-top:9vh}#boat .boat{bottom:13%;width:min(34%,49vh)}.boat-controls{bottom:3%;display:flex;align-items:center;flex-wrap:wrap}.boat-controls #sail{min-height:36px;padding-block:3px}#boat .copy h2{font-size:clamp(23px,6.7vh,55px)}.dialog[data-mode="zhu"][open]{animation-duration:.2s}.dialog[data-mode="zhu"] #detail-image{min-height:22svh}#to-results{display:inline-block!important;margin:12px 0 0 13px!important}#to-results[hidden]{display:none!important}
+#results.active .copy>*{animation-duration:2s}#results.active .copy>:nth-child(2){animation-delay:.85s}#results.active .copy>:nth-child(3){animation-delay:1.8s}#results.active .copy>:nth-child(4){animation-delay:2.7s}#results.active .copy>:nth-child(5){animation-delay:4s}
+.tourists{width:min(33%,43vh);bottom:1%}#village.active .tourists{animation:tour-walk 10s 1.8s linear both,tour-step .68s 1.8s ease-in-out infinite alternate}@keyframes tour-step{from{translate:0 0;rotate:-.7deg}to{translate:0 -1.35vh;rotate:.65deg}}
+#cafe .scene{object-position:center 63%;transform:translateY(4%) scale(1.085);transform-origin:50% 20%}#cafe .copy{width:min(49%,472px);margin:3vh 0 0 2vw}#cafe .copy h2{margin:.33em 0}#cafe .copy p{margin:.6em 0}.cafe-actions{right:19%;bottom:7%}.cafe-cup-closeup{display:none}
+.drifting-waste i{width:clamp(20px,4vw,40px);height:clamp(9px,2vh,17px)}.drifting-waste i:nth-child(5){--x:66%;--y:67%;background:#e3d9c09e;animation-delay:-3s}.drifting-waste i:nth-child(6){--x:91%;--y:63%;background:#b7a069b7;animation-delay:-1s}.drifting-waste i:nth-child(7){--x:58%;--y:56%;background:#7bac9a;animation-delay:-4s}.drifting-waste i:nth-child(8){--x:73%;--y:56%;background:#d1a18fb7;animation-delay:-2s}.drifting-waste i:nth-child(9){--x:54%;--y:66%;background:#e0d3a6aa;animation-delay:-5s}.theme .closing h2 span,.theme .closing .ending-quote span,.theme .thanks{animation-duration:2.6s}.theme .closing h2 span:nth-child(2){animation-delay:1.35s}.theme .closing .ending-quote span:nth-child(1){animation-delay:2.8s}.theme .closing .ending-quote span:nth-child(2){animation-delay:4.8s}.theme .thanks{animation-delay:7.4s}
+#cafe .scene{transform:translateY(2%) scale(1.15);transform-origin:15% 22%}.cafe-actions{right:24%;bottom:10%}#boat .copy{margin-top:1vh}.dialog[data-mode="zhu"] #detail-image:not([hidden]){opacity:1;animation:none}.flow-lines{z-index:0}.eco-web .eco-node{z-index:1}.ring .eco-art{aspect-ratio:1}.dialog.profile .detail-body{min-height:0}.dialog .detail-body{padding-block:4px}.dialog .detail-copy p:last-child{margin-bottom:0}.dialog[data-mode="food"] .ring{margin-top:clamp(12px,5vh,22px)}.dialog[data-mode="food"] .detail-extra{clear:both}.page:focus{outline:none}
+.cover-perch{position:absolute;z-index:1;left:61%;top:24%;width:9%;pointer-events:none;animation:cover-breathe 5.4s ease-in-out infinite alternate}.cover-perch+.cover-perch{left:75%;top:38%;width:6%;animation-delay:-2.7s;opacity:.88}@keyframes cover-breathe{to{translate:1vw -.85vh;rotate:4deg}}
+#gulls .bird{display:block;z-index:1;left:-18%;animation-name:visible-flight;animation-duration:var(--slow,37s);animation-delay:var(--offset,-15s);animation-timing-function:linear;animation-play-state:paused;will-change:transform}#gulls.active .bird{animation-play-state:running}@keyframes visible-flight{0%{transform:translate(0,var(--a,2vh)) rotate(-9deg)}24%{transform:translate(31vw,var(--b,-6vh)) rotate(-5deg)}57%{transform:translate(72vw,var(--c,4vh)) rotate(6deg)}80%{transform:translate(103vw,var(--e,-4vh)) rotate(-5deg)}100%{transform:translate(130vw,var(--f,1vh)) rotate(2deg)}}@media(prefers-reduced-motion:reduce){#gulls .bird{left:var(--x,65%)}}
+.roll-image,.roll-spindle{will-change:clip-path,transform}.journey.ship.skiff{width:clamp(160px,29vw,290px);left:calc(-1 * clamp(160px,29vw,290px));filter:drop-shadow(0 3px 0 #f2d18077) saturate(1.12)}@keyframes skiff-right{0%{transform:translate(0,0) rotate(-2deg)}28%{transform:translate(40vw,-3.8vh) rotate(1deg)}62%{transform:translate(80vw,1.5vh) rotate(-1deg)}100%{transform:translate(calc(100vw + 310px),-2vh)}}
+#boat-status{position:absolute;left:clamp(3%,calc(var(--stop,3%) + 3vw),77%);bottom:41%;max-width:23vw;white-space:normal;margin:0;pointer-events:none}.boat-controls{min-height:38px;bottom:3%;display:block}.boat-controls #sail{display:block}.sprout-actions{display:flex;align-items:center;gap:clamp(7px,1.3vw,14px);flex-wrap:wrap}.sprout-actions .pill,#sprout #to-results{margin:0!important}.sprout-actions .pill{padding-inline:clamp(7px,1vw,15px)}#sprout.slow-forward>.scene{transition:transform 1.75s ease-in,filter 1.75s;transform:scale(1.14);filter:brightness(.76)}#sprout.slow-forward .copy{transition:opacity 1.7s,transform 1.7s;opacity:0;transform:translateX(-5vw)}
+.tourists{width:min(45%,64vh);bottom:-16%;right:15%}#village.active .tourists{animation:tour-walk 2s .7s linear both,tour-step .5s .7s ease-in-out infinite alternate}@keyframes tour-walk{0%{opacity:0;transform:translateX(-11vw)}15%{opacity:1}74%{opacity:1}100%{opacity:0;transform:translateX(23vw)}}#cafe .scene{transform:translateY(-1%) scale(1.24);transform-origin:27% 22%}.cafe-actions{right:25%;bottom:8%}
+.drifting-waste i{width:clamp(28px,5vw,54px);height:clamp(11px,2.8vh,24px)}.drifting-waste i.plastic{background:linear-gradient(90deg,#e0e9e9a6 0 28%,#6a9da9 32% 60%,#d4e6e0b5 63%);clip-path:polygon(0 37%,20% 37%,25% 16%,88% 7%,100% 18%,96% 82%,86% 97%,26% 89%,19% 64%,0 64%);--x:72%;--y:49%;animation-delay:-1s}.drifting-waste i:nth-child(11){--x:48%;--y:57%;rotate:18deg}.drifting-waste i:nth-child(14){--x:89%;--y:54%;rotate:-14deg}.drifting-waste i.can{--x:84%;--y:66%;clip-path:ellipse(47% 43%);background:linear-gradient(#a86b60,#d7a48e,#854a46);rotate:22deg}.drifting-waste i.bag{--x:60%;--y:46%;clip-path:polygon(10% 0,31% 15%,56% 16%,82% 1%,91% 75%,74% 100%,15% 90%);background:#dbe6db9c}.theme .thanks{animation-delay:8.9s}
+.ring .eco-art{aspect-ratio:1}.dialog.profile .detail-body{min-height:0}.dialog .detail-body{padding-block:4px}.dialog .detail-copy p:last-child{margin-bottom:0}.dialog[data-mode="food"] .ring{margin-top:clamp(12px,5vh,22px)}.dialog[data-mode="food"] .detail-extra{clear:both}.page:focus{outline:none}.ring .eco-art{aspect-ratio:1}.dialog.profile .detail-body{min-height:0}.dialog .detail-body{padding-block:4px}.dialog .detail-copy p:last-child{margin-bottom:0}.dialog[data-mode="food"] .ring{margin-top:clamp(12px,5vh,22px)}.dialog[data-mode="food"] .detail-extra{clear:both}.page:focus{outline:none}
+#cover .cover-perch{left:49%;top:14%;z-index:2}#cover .cover-perch+.cover-perch{left:58%;top:52%;width:6%}.roll-spindle{animation:spindle 2.3s ease-in-out both,spindle-hide 2.3s step-end both}@keyframes spindle-hide{0%{visibility:visible}94%,100%{visibility:hidden}}.page:not(.active) .roll-image,.page:not(.active) .roll-spindle{display:none}
+.dialog[data-mode="food"][open]{animation:eco-appear 2.3s cubic-bezier(.22,.65,.34,1) both}@keyframes eco-appear{0%{opacity:0;transform:translateY(12px) scale(.98)}24%{opacity:.16}100%{opacity:1;transform:none}}
+#boat{--boat-width:min(34vw,49svh)}#boat .boat{width:var(--boat-width)}#boat .boat-controls,#boat #boat-status{left:calc(var(--stop,3%) + var(--boat-width)/2);transform:translateX(-50%);width:max-content;max-width:34vw;text-align:center}#boat .boat-controls{display:grid;justify-items:center;bottom:1.8%}#boat #boat-status{bottom:calc(13% + var(--boat-width)*.47 + 1.5vh);animation:point-text .6s ease-out both}@keyframes point-text{from{opacity:0;translate:0 6px}to{opacity:1;translate:0 0}}
+#sprout.active .copy>*{animation-duration:2.3s}#sprout.active .copy>:nth-child(1){animation-delay:.55s}#sprout.active .copy>:nth-child(2){animation-delay:1.4s}#sprout.active .copy>:nth-child(3){animation-delay:2.7s}#sprout.active .copy>:nth-child(4){animation-delay:4s}
+#village.active .copy>*{animation-duration:2.3s}#village.active .copy>:nth-child(1){animation-delay:.65s}#village.active .copy>:nth-child(2){animation-delay:1.7s}#village.active .copy>:nth-child(3){animation-delay:3.05s}#village.active .copy>:nth-child(4){animation-delay:0s}.tourists{z-index:3;right:11%;bottom:-4%;width:min(36%,51svh)}#village.active .tourists{animation:village-walk 2s 3.55s ease-in-out both,tour-step .45s 3.55s ease-in-out infinite alternate}@keyframes village-walk{0%{opacity:0;transform:translateX(-8vw)}10%{opacity:1}80%{opacity:1}100%{opacity:0;transform:translateX(21vw)}}
+.drifting-waste i.glass{--x:80%;--y:46%;width:clamp(38px,5vw,65px);height:clamp(16px,3vh,27px);background:linear-gradient(#86bc9fb0,#346a55d9 48%,#184a3fd9 83%,#88c3a5b0);clip-path:polygon(0 37%,20% 34%,27% 20%,39% 13%,89% 11%,98% 20%,100% 71%,91% 87%,39% 85%,29% 78%,20% 59%,0 59%);rotate:22deg;animation-delay:-2s}.drifting-waste i.glass.amber{--x:55%;--y:61%;background:linear-gradient(#c3aa7ab3,#775432c9 58%,#5d422bdd 82%,#d7aa778f);rotate:-25deg;animation-delay:-4s}
+#finale.active .closing .thanks{animation:none;opacity:0}.theme .closing .ending-quote span:nth-child(2){animation-delay:5.35s}#finale.theme.active .closing .thanks{animation:waterwords 2s 10.2s ease-out both}
+@media(prefers-reduced-motion:reduce){#village.active .tourists{opacity:1}#finale.theme.active .closing .thanks{opacity:1}}
+.ring .eco-art{aspect-ratio:1}.dialog.profile .detail-body{min-height:0}.dialog .detail-body{padding-block:4px}.dialog .detail-copy p:last-child{margin-bottom:0}.dialog[data-mode="food"] .ring{margin-top:clamp(12px,5vh,22px)}.dialog[data-mode="food"] .detail-extra{clear:both}.page:focus{outline:none}
+.roll-image{animation:clean-unroll 2.3s ease-in-out both;will-change:auto;filter:none;box-shadow:none}@keyframes clean-unroll{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}.roll-spindle{display:none!important}
+.journey.ship.skiff{left:35vw;bottom:-13%;animation:diagonal-skiff 5.9s ease-in-out both}@keyframes diagonal-skiff{0%{transform:translate(0,0) rotate(-9deg) scale(.88);opacity:0}12%{opacity:1}28%{transform:translate(14vw,-22vh) rotate(-6deg) scale(.91)}51%{transform:translate(31vw,-31vh) rotate(1deg) scale(.84)}74%{transform:translate(51vw,-35vh) rotate(-6deg) scale(.78)}100%{transform:translate(76vw,-49vh) rotate(-3deg) scale(.72);opacity:1}}
+#sprout.active .copy>*{animation-duration:1.7s}#sprout.active .copy>:nth-child(1){animation-delay:.25s}#sprout.active .copy>:nth-child(2){animation-delay:.8s}#sprout.active .copy>:nth-child(3){animation-delay:1.65s}#sprout.active .copy>:nth-child(4){animation-delay:2.5s}#sprout.slow-forward .wang-portrait{opacity:0;transform:translateX(2vw);transition:opacity .55s ease,transform .75s ease}#sprout:not(.active) .wang-portrait{visibility:hidden}
+.tourists{width:min(67vw,91svh);right:12%;bottom:-8%}#village.active .tourists{animation:village-walk 3.3s 3.55s ease-in-out both,tour-step .47s 3.55s ease-in-out infinite alternate}@keyframes village-walk{0%{opacity:0;transform:translateX(-13vw)}10%{opacity:1}86%{opacity:1}100%{opacity:0;transform:translateX(28vw)}}
+#cafe .scene{object-position:50% 100%;transform:scale(1.28);transform-origin:78% 100%}.cafe-actions{right:29%;bottom:12%}
+.drifting-waste i:nth-child(n){--unused:0;display:block;left:var(--x);top:var(--y);width:clamp(55px,10vw,112px);height:auto;aspect-ratio:1;background:var(--asset-litter) var(--sprite) center/300% auto no-repeat;border-radius:0;clip-path:none;rotate:var(--tilt);filter:drop-shadow(0 2px 3px #12336880)}.drifting-waste i:nth-child(odd){animation-delay:-3s}.drifting-waste i:nth-child(even){animation-delay:-1.8s}
+#finale.theme.active .closing h2 span,#finale.theme.active .closing .ending-quote span,#finale.theme.active .closing .thanks{animation:waterwords 1.6s var(--line-delay,0s) ease-out both}#finale.theme .closing h2 span:nth-child(2){--line-delay:1.55s}#finale.theme .ending-quote span:nth-child(1){--line-delay:3.1s}#finale.theme .ending-quote span:nth-child(2){--line-delay:4.65s}#finale.theme .ending-quote span:nth-child(3){--line-delay:6.2s}#finale.theme .ending-quote span:nth-child(4){--line-delay:7.75s}#finale.theme .thanks{--line-delay:9.3s}
+.ring .eco-art{aspect-ratio:1}.dialog.profile .detail-body{min-height:0}.dialog .detail-body{padding-block:4px}.dialog .detail-copy p:last-child{margin-bottom:0}.dialog[data-mode="food"] .ring{margin-top:clamp(12px,5vh,22px)}.dialog[data-mode="food"] .detail-extra{clear:both}.page:focus{outline:none}
+#cover .cover-perch+.cover-perch{left:67%;top:8%;width:6%;opacity:1;filter:drop-shadow(0 2px 3px #082b42aa)}
+#gulls{align-items:flex-end;padding-bottom:clamp(15px,6svh,55px)}#gulls .copy{width:min(59%,650px)}#gulls .copy h2{font-size:clamp(25px,7vh,60px);text-wrap:balance}#gulls .copy p{line-height:1.45}#gulls .bird{top:calc(2% + var(--y)*.27);width:min(var(--w),15svh);animation-name:upper-flight}#gulls .lead{bottom:6%;right:5%}@keyframes upper-flight{0%{transform:translate(0,0) rotate(-8deg)}24%{transform:translate(31vw,calc(var(--b,-6vh)*.32)) rotate(-5deg)}57%{transform:translate(72vw,calc(var(--c,4vh)*.32)) rotate(5deg)}80%{transform:translate(103vw,calc(var(--e,-4vh)*.32)) rotate(-5deg)}100%{transform:translate(130vw,0) rotate(2deg)}}
+#cover.active .roll-spindle.fine{display:block!important;width:11px;box-shadow:none;background:linear-gradient(90deg,#63462e,#e8c785 46%,#977043);animation:fine-roll 2.3s ease-in-out both;will-change:auto}@keyframes fine-roll{0%{transform:translateX(-11px)}98%{visibility:visible}100%{transform:translateX(100vw);visibility:hidden}}
+#forest.lens-done .scene{transition:none}#forest .copy{width:min(55%,610px)}
+.page.active .copy>*{--entry-gap:.85s;animation-delay:0s}.page.active .copy>:nth-child(2){animation-delay:var(--entry-gap,.85s)}.page.active .copy>:nth-child(3){animation-delay:calc(2 * var(--entry-gap,.85s))}.page.active .copy>:nth-child(n+4){animation-delay:calc(3 * var(--entry-gap,.85s))}#cover .copy .pill{animation-delay:4.8s}
+@media(max-width:740px) and (orientation:landscape){#gulls .copy{width:61%}#gulls .copy p{font-size:12px}#gulls .lead{max-width:30%;padding-inline:10px;font-size:12px}}
+.ring .eco-art{aspect-ratio:1}.dialog.profile .detail-body{min-height:0}.dialog .detail-body{padding-block:4px}.dialog .detail-copy p:last-child{margin-bottom:0}.dialog[data-mode="food"] .ring{margin-top:clamp(12px,5vh,22px)}.dialog[data-mode="food"] .detail-extra{clear:both}.page:focus{outline:none}</style>
+<style id="layout-offsets">#cover [data-line="line-0-0"]{translate:0vw -1svh!important}
+#gulls .copy{margin-left:-3.6vw!important;margin-top:-17.9svh!important}
+#gulls [data-line="line-0-0"]{translate:-0.1vw -36.1svh!important}
+#gulls [data-line="line-1-0"]{translate:-0.4vw -32.2svh!important}
+#gulls [data-line="line-2-0"]{translate:-0.1vw -29.4svh!important}
+#gulls [data-line="line-2-1"]{translate:0.1vw -27.2svh!important}
+#forest [data-line="line-0-0"]{translate:0.3vw -5.2svh!important}
+#forest [data-line="line-1-1"]{translate:0vw -2.3svh!important}
+#forest [data-line="line-2-0"]{translate:0.2vw -2svh!important}
+#forest [data-line="line-1-0"]{translate:-0.1vw -3.9svh!important}
+#village [data-line="line-0-0"]{translate:0.5vw -4.4svh!important}
+#village [data-line="line-1-0"]{translate:-0.3vw -2.6svh!important}
+#village [data-line="line-2-0"]{translate:-0.2vw -1.8svh!important}
+#village [data-line="line-2-1"]{translate:-0.4vw -1.6svh!important}
+#cafe .copy{margin-left:9.2vw!important;margin-top:1.5svh!important}
+#finale [data-line="line-3-0"]{translate:-0.1vw 3.3svh!important}
+#finale [data-line="line-2-3"]{translate:-0.1vw 4svh!important}
+#finale [data-line="line-2-2"]{translate:-0.1vw 4.4svh!important}
+#finale [data-line="line-0-0"]{translate:0.3vw -4.9svh!important}
+#finale [data-line="line-1-0"]{translate:0vw -2.2svh!important}
+#finale [data-line="line-2-0"]{translate:0vw 1.8svh!important}
+#finale [data-line="line-2-1"]{translate:0.1vw 1.4svh!important}</style><style id="map-position-adjustment">#cover .lake-map{top:27%}#cover .cover-perch{top:19%}#cover .cover-perch+.cover-perch{top:13%}#cover .copy button[data-page="1"]{position:relative;top:-3svh}</style><style id="gull-and-dive-layout">
+#gulls .copy .lead{position:static;display:table;margin:clamp(8px,2.1svh,18px) 0 0;max-width:none;white-space:nowrap}
+#gulls.page .bird{animation-name:gull-swell;animation-timing-function:linear;transform-origin:center}
+@keyframes gull-swell{
+ 0%{transform:translate(0,0) rotate(-4deg) scale(.97)}
+ 13%{transform:translate(17vw,calc(var(--b,-6vh)*.48)) rotate(-11deg) scale(1.03)}
+ 26%{transform:translate(34vw,calc(var(--c,4vh)*.55)) rotate(7deg) scale(.96)}
+ 40%{transform:translate(52vw,calc(var(--a,2vh)*.65 - 2vh)) rotate(-7deg) scale(1.02)}
+ 54%{transform:translate(70vw,calc(var(--c,4vh)*.55 + 1vh)) rotate(8deg) scale(.97)}
+ 70%{transform:translate(91vw,calc(var(--e,-4vh)*.62)) rotate(-10deg) scale(1.03)}
+ 85%{transform:translate(110vw,calc(var(--f,1vh)*.6 + 1vh)) rotate(6deg) scale(.97)}
+ 100%{transform:translate(130vw,-1vh) rotate(-4deg) scale(1)}
+}
+</style><style id="cover-entry-timing">
+#cover.page.active .copy>.kicker{animation:cover-entry 1.75s .48s ease-out both}
+#cover.page.active .copy>h1{animation:cover-entry 1.38s 1.33s ease-out both}
+#cover.page.active .copy>h1+p{animation:cover-entry 1.38s 2.18s ease-out both}
+#cover.page.active .copy>.gold{animation:cover-entry 1.38s 3.03s ease-out both}
+#cover.page.active>.lake-map{animation:cover-entry 1.38s 3.88s ease-out both}
+#cover.page.active .copy>button[data-page="1"]{animation:cover-entry 1.38s 4.73s ease-out both}
+@keyframes cover-entry{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
+</style><style id="cover-calligraphy">
+#cover.page .copy h1{white-space:nowrap;font-family:"Kaiti SC",STKaiti,KaiTi,"DFKai-SB","Noto Serif CJK SC",serif;font-weight:700;letter-spacing:.015em;font-size:clamp(39px,min(7vw,15svh),111px);line-height:1.05;text-shadow:none}
+#cover.page .copy h1 .editable-line{color:#ffe8b1;background:linear-gradient(175deg,#fff9dd 12%,#f9dc96 63%,#eac579 100%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(1px 3px 1px #082841b8)}
+#cover.page .copy h1 .editable-line::after{content:"";display:block;width:min(88%,13em);height:.07em;margin:.09em 0 .13em;background:linear-gradient(90deg,#dfb77800,#ebc688d9 12%,#f6e1a189 69%,transparent);clip-path:polygon(0 39%,20% 17%,60% 4%,100% 32%,89% 56%,13% 100%)}
+#cover.page.active .copy>button[data-page="1"]{animation-delay:6.15s}#cover.page.active>.lake-map{animation-delay:3.72s}
+#cover .cover-perch{animation-name:cover-keel}#cover .cover-perch+.cover-perch{animation-name:cover-keel-second}
+@keyframes cover-keel{0%{translate:-.4vw 1.2vh;rotate:-4deg}45%{translate:1.3vw -1.8vh;rotate:4deg}100%{translate:2.2vw -.45vh;rotate:1deg}}
+@keyframes cover-keel-second{0%{translate:-.6vw -1.2vh;rotate:4deg}55%{translate:1vw 1.25vh;rotate:-4deg}100%{translate:2vw -1.4vh;rotate:2deg}}
+</style><style id="cover-type-spacing">#cover.page .copy{display:flex;flex-direction:column;align-items:flex-start;gap:clamp(7px,1.9svh,15px)}#cover.page .copy>p,#cover.page .copy>h1{margin:0}#cover.page .copy>h1 .editable-line::after{margin:.09em 0 .05em}#cover.page .copy>button[data-page="1"]{top:0;margin-top:clamp(3px,.7svh,7px)}</style><style id="skiff-jade-wake">
+.journey.ship.skiff.skiff-travel{width:clamp(176px,32vw,318px);isolation:isolate;filter:none}
+.skiff-travel .skiff-art{position:relative;z-index:1;display:block;width:100%;height:auto;filter:drop-shadow(0 3px 0 #f2d18077);animation:skiff-float 1.75s ease-in-out infinite alternate}
+.skiff-travel .skiff-wake{position:absolute;z-index:0;left:-31%;right:13%;bottom:0;height:30%;pointer-events:none}
+.skiff-wake i{position:absolute;right:0;top:var(--height);width:64%;height:36%;border-bottom:2px solid #e9f1c7;border-radius:50%;transform-origin:right center;animation:wake-spread 1.8s var(--delay) ease-out infinite}
+@keyframes wake-spread{from{opacity:.78;transform:translate(0,0) scaleX(.32)}to{opacity:0;transform:translate(-40%,22%) scale(1.37,1.45)}}
+@keyframes skiff-float{from{transform:translateY(-1px) rotate(-1deg)}to{transform:translateY(3px) rotate(.8deg)}}
+</style><style id="ecology-node-zoom">
+#detail-extra .eco-web .eco-node{transform-origin:center;transition:scale .28s ease-out,box-shadow .28s ease-out,border-color .28s ease-out}
+#detail-extra .eco-web .eco-node.inspected{z-index:3;scale:1.19;border-color:#ffe6a3;box-shadow:0 0 0 2px #fff0b33b,0 0 17px #e9ce7566;animation:eco-inspect .46s cubic-bezier(.21,.7,.25,1) both}
+#detail-extra .eco-web .eco-node.inspected .eco-art{filter:brightness(1.13) drop-shadow(0 2px 5px #061723)}
+@keyframes eco-inspect{0%{scale:1}68%{scale:1.24}100%{scale:1.19}}
+</style><style id="freshwater-shell-illustration">#detail-extra .shell-node .eco-art{background-image:url(./freshwater-shells.png);background-size:contain;background-position:center}</style><style id="taihu-ambient-motion">
+.ambient-water{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;isolation:isolate}
+.ambient-water::before,.ambient-water::after{content:"";position:absolute;inset:0;opacity:0;animation-play-state:paused}
+.page.active .ambient-water::before,.page.active .ambient-water::after,.page.active .fish-breath i{animation-play-state:running}
+.ambient-water.surface::before{top:var(--waterline,46%);left:-8%;right:-8%;bottom:3%;background:repeating-linear-gradient(177deg,transparent 0 18px,#ffeea824 22px,transparent 26px 45px);mask-image:radial-gradient(ellipse at 69% 55%,#000 4%,#0008 38%,transparent 72%);mix-blend-mode:screen;animation:lake-shimmer 8s ease-in-out infinite alternate}
+.ambient-water.surface::after{inset:43% -5% 5%;background:radial-gradient(ellipse 29% 8% at 66% 56%,#ffdfa841,transparent 95%),radial-gradient(ellipse 16% 6% at 77% 73%,#e3f3dc43,transparent 93%);mix-blend-mode:screen;animation:lake-shimmer 11s -5s ease-in-out infinite alternate-reverse}
+.ambient-water.depth::before{inset:-12% -4% 10%;background:conic-gradient(from 167deg at 69% 0%,transparent 0 6deg,#d8ed9430 9deg,transparent 16deg 28deg,#c1f3d321 36deg,transparent 46deg 360deg);filter:blur(9px);transform-origin:69% 0;mix-blend-mode:screen;animation:depth-light 12s ease-in-out infinite alternate}
+.ambient-water.depth::after{inset:48% -2% -8%;background:radial-gradient(ellipse at 90% 82%,#96dfa52b,transparent 29%),radial-gradient(ellipse at 9% 87%,#accf6a24,transparent 26%);mix-blend-mode:screen;animation:lake-shimmer 10s -4s ease-in-out infinite alternate}
+#sprout .ambient-water.depth::before{opacity:.22}#cafe .ambient-water.surface::before{top:38%;bottom:45%}#cafe .ambient-water.surface::after{top:24%;bottom:38%}#village .ambient-water.surface::before{top:42%;opacity:.28}#finale .ambient-water.surface{--waterline:48%}
+.fish-breath{position:absolute;left:var(--mouth-x,57%);top:var(--mouth-y,64%);width:1px;height:1px;z-index:1;pointer-events:none}
+.fish-breath i{position:absolute;width:var(--size,5px);height:var(--size,5px);border:1px solid #dffdeabd;border-radius:50%;background:#baf6dd17;opacity:0;animation:fish-bubble var(--speed,5.4s) var(--delay,0s) linear infinite;animation-play-state:paused}
+#forest.zoom-eco .fish-breath,#forest.lens-done .fish-breath{visibility:hidden}
+@keyframes lake-shimmer{from{opacity:.24;transform:translateX(-1.7%) skewX(-1deg)}to{opacity:.55;transform:translate(1.7%,.5%) skewX(1deg)}}@keyframes depth-light{from{opacity:.22;transform:rotate(-1.8deg)}to{opacity:.52;transform:rotate(1.8deg)}}
+@keyframes fish-bubble{0%,58%{opacity:0;transform:translate(0,0) scale(.45)}64%{opacity:.58}86%{opacity:.42}100%{opacity:0;transform:translate(var(--drift,-11px),-42px) scale(1.15)}}
+@media(prefers-reduced-motion:reduce){.ambient-water,.fish-breath{display:none!important}}
+</style></head><body><div class="progress" aria-hidden="true"></div>
+<main class="scroll" aria-label="横向长卷">
+<section class="page" id="cover"><div class="ambient-water surface" aria-hidden="true"></div><img class="scene" data-asset="scene0.png" alt=""><div class="copy"><p class="kicker" data-line-block="line-0"><span class="editable-line" data-line="line-0-0" style="display: block;">苏州太湖胥湖湾</span></p><h1 data-line-block="line-1"><span class="editable-line" data-line="line-1-0" style="display: block;">水下“护林员”</span></h1><p data-line-block="line-2"><span class="editable-line" data-line="line-2-0" style="display: block;">湖湾生态修复纪实</span></p><p class="gold" data-line-block="line-3"><span class="editable-line" data-line="line-3-0" style="display: block;">红嘴鸥飞到的地方，湖底有一片森林。</span></p><button class="pill" data-page="1">展开画卷</button><p class="hint">横握手机观看，也可直接左右滑动</p></div><div class="lake-map" aria-label="苏州太湖示意"><div class="map-water"></div><span class="map-pin"></span><b>苏州 · 太湖</b><small>区位示意</small></div><img class="cover-perch" data-asset="gull.png" alt=""><img class="cover-perch" data-asset="gull.png" alt=""></section>
+<section class="page" id="gulls"><div class="ambient-water surface" aria-hidden="true"></div><img class="scene" data-asset="scene1.png" alt=""><div class="copy"><p class="kicker" data-line-block="line-0"><span class="editable-line" data-line="line-0-0" style="display: block;">湖面 · 冬日来客</span></p><h2 data-line-block="line-1"><span class="editable-line" data-line="line-1-0" style="display: block;">冬日来客，掠过太湖</span></h2><p data-line-block="line-2"><span class="editable-line" data-line="line-2-0" style="display: block;">几百只红嘴鸥来到胥湖湾栖息。它们一会儿掠过湖面，一</span><span class="editable-line" data-line="line-2-1" style="display: block;">会儿落在波光里。吸引它们停留的食物，藏在湖面之下。</span></p><button class="pill lead" data-lead="2" data-guide="gull">潜入湖底</button></div><img class="bird" data-asset="gull.png" alt="" style="--y:19%;--w:11%;--slow:33s;--offset:-20s;--x:17%;--a:-2vh;--b:-11vh;--c:0vh;--e:-14vh;--f:2vh"><img class="bird" data-asset="gull.png" alt="" style="--y:42%;--w:7%;--slow:39s;--offset:-5s;--x:34%;--a:5vh;--b:-5vh;--c:3vh;--e:-7vh;--f:1vh"><img class="bird" data-asset="gull.png" alt="" style="--y:58%;--w:9%;--slow:35s;--offset:-22s;--x:51%;--a:1vh;--b:-7vh;--c:6vh;--e:-2vh;--f:1vh"><img class="bird" data-asset="gull.png" alt="" style="--y:24%;--w:5%;--slow:43s;--offset:-4s;--x:68%;--a:1vh;--b:-2vh;--c:6vh;--e:-12vh;--f:-1vh"><img class="bird" data-asset="gull.png" alt="" style="--y:66%;--w:7%;--slow:38s;--offset:-26s;--x:85%;--a:0vh;--b:-8vh;--c:1vh;--e:-5vh;--f:5vh"><img class="bird" data-asset="gull.png" alt="" style="--y:33%;--w:9%;--slow:36s;--offset:-13s;--x:16%;--a:4vh;--b:-14vh;--c:-1vh;--e:-7vh;--f:2vh"><img class="bird" data-asset="gull.png" alt="" style="--y:12%;--w:6%;--slow:42s;--offset:-28s;--x:33%;--a:0vh;--b:-3vh;--c:6vh;--e:-1vh;--f:3vh"><img class="bird" data-asset="gull.png" alt="" style="--y:51%;--w:5%;--slow:39s;--offset:-16s;--x:50%;--a:6vh;--b:-3vh;--c:-3vh;--e:4vh;--f:-2vh"><img class="bird" data-asset="gull.png" alt="" style="--y:39%;--w:11%;--slow:35s;--offset:-27s;--x:67%;--a:1vh;--b:-11vh;--c:3vh;--e:-4vh;--f:2vh"><img class="bird" data-asset="gull.png" alt="" style="--y:69%;--w:5%;--slow:42s;--offset:-11s;--x:84%;--a:1vh;--b:-5vh;--c:0vh;--e:-8vh;--f:4vh"><img class="bird" data-asset="gull.png" alt="" style="--y:29%;--w:7%;--slow:38s;--offset:-35s;--x:15%;--a:0vh;--b:-9vh;--c:1vh;--e:-12vh;--f:1vh"><img class="bird" data-asset="gull.png" alt="" style="--y:55%;--w:8%;--slow:41s;--offset:-32s;--x:32%;--a:-2vh;--b:-7vh;--c:6vh;--e:-2vh;--f:4vh"><img class="bird flock-gull" data-asset="gull.png" alt="" style="--y:21%;--w:4%;--slow:37s;--offset:-13s;--a:0vh;--b:-5vh;--c:0vh;--e:-0vh"><img class="bird flock-gull" data-asset="gull.png" alt="" style="--y:46%;--w:5%;--slow:38s;--offset:-14s;--a:1vh;--b:-6vh;--c:1vh;--e:-1vh"><img class="bird flock-gull" data-asset="gull.png" alt="" style="--y:29%;--w:6%;--slow:39s;--offset:-16s;--a:2vh;--b:-7vh;--c:2vh;--e:-2vh"><img class="bird flock-gull" data-asset="gull.png" alt="" style="--y:53%;--w:7%;--slow:40s;--offset:-17s;--a:3vh;--b:-8vh;--c:3vh;--e:-3vh"><img class="bird flock-gull" data-asset="gull.png" alt="" style="--y:40%;--w:4%;--slow:41s;--offset:-17s;--a:0vh;--b:-9vh;--c:4vh;--e:-4vh"><img class="bird flock-gull" data-asset="gull.png" alt="" style="--y:28%;--w:5%;--slow:37s;--offset:-19s;--a:1vh;--b:-10vh;--c:0vh;--e:-5vh"><img class="bird flock-gull" data-asset="gull.png" alt="" style="--y:44%;--w:6%;--slow:38s;--offset:-21s;--a:2vh;--b:-11vh;--c:1vh;--e:-0vh"><img class="bird flock-gull" data-asset="gull.png" alt="" style="--y:57%;--w:7%;--slow:39s;--offset:-22s;--a:3vh;--b:-12vh;--c:2vh;--e:-1vh"><img class="bird flock-gull" data-asset="gull.png" alt="" style="--y:33%;--w:4%;--slow:40s;--offset:-23s;--a:0vh;--b:-5vh;--c:3vh;--e:-2vh"><img class="bird flock-gull" data-asset="gull.png" alt="" style="--y:51%;--w:5%;--slow:41s;--offset:-25s;--a:1vh;--b:-6vh;--c:4vh;--e:-3vh"></section>
+<section class="page" id="forest"><div class="ambient-water depth" aria-hidden="true"></div><span class="fish-breath" aria-hidden="true"><i style="--delay:-.8s;--size:4px"></i><i style="--delay:-.38s;--size:6px;--drift:4px"></i><i style="--delay:0s;--size:3px;--drift:-6px"></i></span><img class="scene" data-asset="scene2.png" alt=""><div class="lights"></div><div class="copy"><p class="kicker" data-line-block="line-0"><span class="editable-line" data-line="line-0-0" style="display: block;">下潜 · 水下森林</span></p><h2 data-line-block="line-1"><span class="editable-line" data-line="line-1-0" style="display: block;">一片草，撑起一条食</span><span class="editable-line" data-line="line-1-1" style="display: block;">物链</span></h2><p data-line-block="line-2"><span class="editable-line" data-line="line-2-0" style="display: block;">将近一年，“水下护林员”们种出了 100 万平方米的水下森林。草密了，鱼虾多了，也给红嘴鸥提供了觅食的地方。</span></p><button class="pill" data-info="food">探索生态</button> <button class="pill unlock" id="to-boat" data-page="3" hidden="">随船巡湖</button></div></section>
+<section class="page" id="boat"><div class="ambient-water surface" aria-hidden="true"></div><img class="scene" data-asset="scene0.png" alt=""><img class="boat" data-asset="boat.png" alt="三条并排的小船由横杆连接"><div class="copy"><p class="kicker" data-line-block="line-0"><span class="editable-line" data-line="line-0-0" style="display: block;">巡湖 · 养护日常</span></p><h2 data-line-block="line-1"><span class="editable-line" data-line="line-1-0" style="display: block;">一趟船，要跑 20 个点</span><span class="editable-line" data-line="line-1-1" style="display: block;">位</span></h2><p data-line-block="line-2"><span class="editable-line" data-line="line-2-0" style="display: block;">为了在风浪里作业，养护员把三条渔船拼在一起。无论高温</span><span class="editable-line" data-line="line-2-1" style="display: block;">还是零下，他们每天都要到湖面养护。</span></p><button class="pill" data-info="zhu">认识朱劲草</button> <button class="pill" id="sail" hidden="">点船开航</button></div><div id="boat-controls" class="boat-controls"></div><p id="boat-status" role="status" hidden=""></p></section>
+<section class="page" id="sprout"><div class="ambient-water depth" aria-hidden="true"></div><img class="scene" data-asset="scene2.png" alt=""><div class="wang-portrait"><img class="figure wang" data-asset="wang.png" alt="王鼓林指向手中的菹草芽"><img class="sprout-art" data-asset="plant.png" alt="放大的菹草芽插画"></div><div class="copy"><p class="kicker" data-line-block="line-0"><span class="editable-line" data-line="line-0-0" style="display: block;">捞起一枚新芽</span></p><h2 data-line-block="line-1"><span class="editable-line" data-line="line-1-0" style="display: block;">冬天，菹草芽萌发了</span></h2><p data-line-block="line-2"><span class="editable-line" data-line="line-2-0" style="display: block;">项目技术负责人王鼓林说，最近种下的菹草芽已按计划萌</span><span class="editable-line" data-line="line-2-1" style="display: block;">发，为来年水生植被修复打下基础。</span></p><div class="sprout-actions"><button class="pill" data-info="wang">认识王鼓林</button> <button class="pill" data-info="plant" hidden="">查看菹草芽</button> <button class="pill unlock" id="to-results" data-page="5" hidden="">继续前进</button></div></div></section>
+<section class="page" id="results"><div class="ambient-water depth" aria-hidden="true"></div><img class="scene" data-asset="scene2.png" alt=""><div class="lights"></div><div class="copy"><p class="kicker" data-line-block="line-0"><span class="editable-line" data-line="line-0-0" style="display: block;">修复 · 胥湖湾</span></p><h2 data-line-block="line-1"><span class="editable-line" data-line="line-1-0" style="display: block;">湖底重新长成森林</span></h2><p data-line-block="line-2"><span class="editable-line" data-line="line-2-0" style="display: block;">养护员根据水位、气温和风向调整补种。水生植被恢复</span><span class="editable-line" data-line="line-2-1" style="display: block;">后，可在一定程度上抑制蓝藻。</span></p><div class="stats"><div><strong data-count="83.9">83.9%</strong>修复区沉水植物平均覆盖率</div><div><strong data-count="7">+7 种</strong>较修复前新增物种</div></div><button class="pill" data-page="6">继续往岸边走</button></div></section>
+<section class="page" id="village"><div class="ambient-water surface" aria-hidden="true"></div><img class="scene" data-asset="scene3.png" alt=""><img class="tourists" data-asset="tourists.png" alt="卡通游客沿湖岸向右走"><i class="village-spark" style="--x:70%;--y:53%;--d:-0s" aria-hidden="true"></i><i class="village-spark" style="--x:77%;--y:56%;--d:-0.3s" aria-hidden="true"></i><i class="village-spark" style="--x:83%;--y:61%;--d:-0.6s" aria-hidden="true"></i><i class="village-spark" style="--x:63%;--y:65%;--d:-0.8999999999999999s" aria-hidden="true"></i><i class="village-spark" style="--x:88%;--y:59%;--d:-1.2s" aria-hidden="true"></i><div class="copy"><p class="kicker" data-line-block="line-0"><span class="editable-line" data-line="line-0-0" style="display: block;">靠岸 · 太湖村落</span></p><h2 data-line-block="line-1"><span class="editable-line" data-line="line-1-0" style="display: block;">草在水下长日子在岸上长</span></h2><p data-line-block="line-2"><span class="editable-line" data-line="line-2-0" style="display: block;">一湖碧水迎来了红嘴鸥，也迎来一拨接一拨的游客。顺着</span><span class="editable-line" data-line="line-2-1" style="display: block;">湖岸走，去咖啡露台看看。</span></p><button class="pill" id="visit-cafe" data-page="7" hidden="">去湖边喝咖啡</button></div></section>
+<section class="page" id="cafe"><div class="ambient-water surface" aria-hidden="true"></div><div class="delivery" hidden=""><div class="cup-tray"><i class="drink-art" role="img"><img class="cup-sheet" data-asset="drinks.png" alt=""></i><i class="vapor" aria-hidden="true"></i><i class="vapor second" aria-hidden="true"></i></div><p role="status"></p><button class="pill" id="put-cup">收下这杯</button></div><img class="scene" data-asset="scene4.png" alt=""><i class="steam" aria-hidden="true"></i><div class="cafe-actions"><button class="pill hot coffee-hot" data-info="coffee">点杯咖啡</button><button class="pill unlock" id="to-finale" data-page="8" hidden="">看湖湾的变化</button></div><div class="copy"><p class="kicker" data-line-block="line-0"><span class="editable-line" data-line="line-0-0" style="display: block;">湖边咖啡</span></p><h2 data-line-block="line-1"><span class="editable-line" data-line="line-1-0" style="display: block;">好风景带来好生意</span></h2><p data-line-block="line-2"><span class="editable-line" data-line="line-2-0" style="display: block;">天气好时，咖啡店一百多桌通常都能坐满。</span></p></div></section>
+<section class="page" id="finale"><div class="ambient-water surface" aria-hidden="true"></div><img class="scene" data-asset="finale.png" alt=""><img class="scene before" data-asset="before.png" alt=""><div class="drifting-waste" aria-hidden="true"><i style="--sprite:0%;--x:54%;--y:51%;--tilt:12deg"></i><i style="--sprite:50%;--x:73%;--y:61%;--tilt:-8deg"></i><i style="--sprite:100%;--x:84%;--y:47%;--tilt:2deg"></i><i style="--sprite:0%;--x:88%;--y:69%;--tilt:-22deg"></i><i style="--sprite:100%;--x:58%;--y:72%;--tilt:10deg"></i></div><div class="copy closing"><p class="kicker" data-line-block="line-0"><span class="editable-line" data-line="line-0-0" style="display: block;">太湖胥湖湾 · 修复前后</span></p><h2 data-line-block="line-1"><span data-line="line-1-0">草在水下长，</span><span data-line="line-1-1">日子在岸上长</span></h2><p class="ending-quote" data-line-block="line-2"><span data-line="line-2-0">清波之上，是鸟，是游人，</span><span data-line="line-2-1">是岸边一年比一年热闹的灯火。</span><span data-line="line-2-2">生态修复带来绿色发展，</span><span data-line="line-2-3">共同绘就了一幅人与自然和谐共生的美丽画卷。</span></p><p class="thanks" data-line-block="line-3"><span class="editable-line" data-line="line-3-0" style="display: block;">感谢您的观看</span></p></div><button class="pill" id="compare" aria-pressed="false">看修复后</button><small class="comparison-note">修复前后及漂浮物为插画示意</small><span id="phase" class="phase" role="status">修复前 · 水草稀疏</span></section></main>
+<aside class="rotate"><strong>请横握手机</strong><span>横屏展开太湖长卷</span></aside>
+<img id="portrait-preload" fetchpriority="high" data-asset="zhu.png" hidden="" alt=""><dialog class="dialog"><button class="pill" id="close" aria-label="关闭介绍">关闭</button><div class="detail-body"><img id="detail-image" alt="" hidden=""><div class="detail-copy"><h3 id="detail-title"></h3><p id="detail-role" class="gold"></p><p id="detail-text"></p></div></div><div id="detail-extra"></div></dialog>
+<script>
+const embedded={"ecology.png":"./ecology.png","drinks.png":"./drinks.png","scene2.png":"./scene2.png","litter.png":"./litter.png","scene0.png":"./scene0.png","gull.png":"./gull.png","scene1.png":"./scene1.png","boat.png":"./boat.png","wang.png":"./wang.png","plant.png":"./plant.png","scene3.png":"./scene3.png","tourists.png":"./tourists.png","scene4.png":"./scene4.png","finale.png":"./finale.png","before.png":"./before.png","zhu.png":"./zhu.png","skiff.png":"./skiff.png"};
+Object.entries(embedded).forEach(([name,url])=>document.documentElement.style.setProperty("--asset-"+name.split(".")[0],"url("+url+")"));
+document.querySelectorAll("[data-asset]").forEach(img=>img.src=embedded[img.dataset.asset]);
+const scroller=document.querySelector('.scroll');
+const pages=[...document.querySelectorAll('.page')];
+const labels=['封面','红嘴鸥','下潜','三拼船','菹草芽','修复','村落','咖啡','尾声'];
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+let active=0;
+let counted=false;
+let villageStarted=false;
+function revealVillage(){
+ if(villageStarted)return;
+ villageStarted=true;
+ setTimeout(()=>{document.querySelector("#visit-cafe").hidden=false;},reduced.matches?0:7000);
+}
+function update(){
+  active=Math.min(pages.length-1,Math.max(0,Math.round(scroller.scrollLeft/scroller.clientWidth)||0));
+  if(active===5&&!counted){counted=true;if(reduced.matches)countStats();else setTimeout(countStats,3400);}
+  if(active===6)revealVillage();
+  pages.forEach((p,i)=>p.classList.toggle('active',i===active));
+  document.querySelector('.progress').style.width=(active+1)/pages.length*100+'%';
+}
+function countStats(){
+ const counters=[...document.querySelectorAll('[data-count]')];
+ const paint=t=>counters.forEach(e=>{const n=Number(e.dataset.count);e.textContent=n===7?'+'+Math.floor(n*t)+' 种':(n*t).toFixed(1)+'%';});
+ if(reduced.matches){paint(1);return;}
+ const start=performance.now();
+ function frame(now){const t=Math.min((now-start)/5800,1);paint(1-(1-t)**2);if(t<1)requestAnimationFrame(frame);}
+ requestAnimationFrame(frame);
+}
+function go(i){active=i;scroller.scrollTo({left:i*scroller.clientWidth,behavior:'instant'});update();playFinale();}
+document.querySelectorAll('[data-page]').forEach(b=>b.onclick=()=>{const i=Number(b.dataset.page);if(i===active)return;lead(i,active===3||i===3?'boat':active===0?'scroll':i===6?'drone':'scenery');});
+scroller.addEventListener('scroll',update,{passive:true});
+addEventListener('resize',()=>scroller.scrollTo({left:pages[active].offsetLeft,behavior:'instant'}));
+update();
+const finale=document.querySelector("#finale");
+const compare=document.querySelector("#compare");
+const phase=document.querySelector("#phase");
+let played=false;
+let revealTimer;
+function setRestored(restored){
+  finale.classList.toggle("restored",restored);
+  compare.textContent=restored?"看修复前":"看修复后";
+  compare.setAttribute("aria-pressed",String(restored));
+  if(restored) setTimeout(()=>finale.classList.add("theme"),reduced.matches?0:5900);
+  phase.textContent=restored?"修复后 · 水草成林":"修复前 · 水草稀疏";
+}
+function playFinale(){
+  if(active===pages.length-1 && !played){
+    played=true;
+    revealTimer=setTimeout(()=>setRestored(true), reduced.matches?0:2200);
+  }
+}
+compare.textContent="看修复后";
+compare.onclick=()=>{clearTimeout(revealTimer);played=true;setRestored(!finale.classList.contains("restored"));};
+scroller.addEventListener("scroll",playFinale,{passive:true});
+playFinale();
+const data={
+  zhu:['朱劲草','苏州城投环境科技发展有限公司项目现场负责人','他和同事每天上湖养护，一趟巡查 20 个点位，并根据四季气候和现场条件调整补种。','zhu.png'],
+  wang:['王鼓林','苏州城投环境科技发展有限公司技术负责人','他和同事打捞检查近期种下的菹草芽，确认它们已按计划萌发。','wang.png'],
+  plant:['菹草芽','菹，读 zū','文稿中，王鼓林展示了近期种下、已经萌发的菹草芽。它们能在当时的冬季水温下存活，为来年水生植被修复打下基础。','plant.png'],
+  food:['水下森林里的食物链','','点图认识湖里的生物'],
+  coffee:['湖边的一杯咖啡','咖啡店负责人 吕小吕','吕小吕在报道中说，天气好的时候，一百多桌通常都能坐满，来访的朋友也越来越多。']
+};
+const dialog=document.querySelector('dialog');
+dialog.setAttribute('aria-labelledby','detail-title');
+const extra=document.querySelector('#detail-extra');
+const ecology=[
+ ['水草','0%','水草给鱼虾和底栖动物提供藏身空间。它是整幅水下森林的栖息背景。'],
+ ['浮游生物','25%','部分浮游动物以浮游植物为食，也会被小鱼和部分虾类摄食。'],
+ ['螺与贝','50%','部分螺刮食藻类，贝类可滤食水中颗粒。红嘴鸥也可能吃螺和贝，它们并非这里展示的主要食物。'],
+ ['鱼虾','75%','部分小鱼和虾摄食浮游生物，鱼虾又可以成为红嘴鸥的食物。'],
+ ['红嘴鸥','100%','红嘴鸥可在这里觅食，食物包括小鱼虾。']
+];
+const drinks=[['美式','0%','一杯清爽的黑咖啡，配一眼开阔湖面。'],['拿铁','50%','奶香柔和，杯面浮着一片叶形拉花。'],['橙香冰咖啡','100%','青绿湖景旁，添一点明亮的橙色。']];
+function renderChoices(type){
+ const list=type==='food'?ecology:drinks;
+ const group=document.createElement('div');
+ group.className=type==='food'?'ecosystem':'drinks';
+ if(type==='food'){group.classList.add('ring','eco-web');extra.innerHTML='<p class="eco-chain">日光养育藻类 · 浮游植物 → 浮游动物 → 小鱼虾 → 红嘴鸥</p>';const core=document.createElement('span');core.className='ring-core';core.className='sediment';core.textContent='落叶与残屑 · 微生物分解 · 养分回到水中';group.append(core);group.insertAdjacentHTML('afterbegin','<svg class="flow-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M12 69 Q20 30 33 24 Q47 21 65 43 Q75 43 87 22 M33 24 Q32 55 38 70 Q46 89 71 89 M38 70 Q51 58 65 43 M72 89 Q30 98 12 69"/></svg>');}
+ else {extra.innerHTML='<p>选一杯湖边咖啡 · 插画菜单</p>';}
+ const note=document.createElement('p');note.setAttribute('aria-live','polite');
+ list.forEach(([name,pos,body],i)=>{
+  const b=document.createElement('button');b.className=type==='food'?'eco-node':'drink';if(type==='food'&&name==='螺与贝')b.classList.add('shell-node');
+  b.innerHTML='<i aria-hidden="true" class="'+(type==='food'?'eco-art':'drink-art')+'" style="--pos:'+pos+'"></i>'+name;
+  b.setAttribute('aria-pressed',String(i===0));
+  b.onclick=()=>{[...group.children].forEach(x=>x.setAttribute('aria-pressed',String(x===b)));note.textContent=body;if(type==='food'){
+  group.querySelectorAll('.inspected').forEach(node=>node.classList.remove('inspected'));
+  void b.offsetWidth;
+  b.classList.add('inspected');
+  document.querySelector('#to-boat').hidden=false;
+ }if(type==='coffee')serve(name,pos);};
+  if(type==='food')b.style.setProperty('--node',i);
+  group.append(b);
+ });
+ note.textContent=list[0][2];extra.append(group,note);
+}
+function openInfo(type){
+  const [title,role,body,image]=data[type];
+  extra.replaceChildren();
+  dialog.dataset.mode=type;
+  const preload=document.querySelector('#portrait-preload');
+  dialog.className='dialog '+(type==='food'||type==='coffee'?'diagram':type==='plant'?'profile botany':'profile');
+  if(type==='food'||type==='coffee')renderChoices(type);
+
+  document.querySelector('#detail-title').textContent=title;
+  document.querySelector('#detail-role').textContent=role;
+  document.querySelector('#detail-text').textContent=body;
+  const img=document.querySelector('#detail-image');
+  img.hidden=!image;
+  if(image){img.src=type==='zhu'&&preload?.src?preload.src:embedded[image];img.alt=title+'插画';}else img.removeAttribute('src');
+  if(type==='coffee'){const cafe=document.querySelector('#cafe');cafe.classList.remove('brew');void cafe.offsetWidth;cafe.classList.add('brew');}
+  dialog.showModal();
+}
+document.querySelectorAll('[data-info]').forEach(b=>b.onclick=()=>{
+ if(b.dataset.info!=='food'||reduced.matches||b.dataset.explored==='true'){openInfo(b.dataset.info);return;}
+ const forest=pages[2];if(forest.classList.contains('zoom-eco')){openInfo('food');return;}forest.classList.add('zoom-eco');
+ clearTimeout(guideTimer);guideTimer=setTimeout(()=>{forest.classList.add('lens-done');forest.classList.remove('zoom-eco');b.dataset.explored='true';openInfo('food');requestAnimationFrame(()=>forest.classList.remove('lens-done'));},1050);
+});
+document.querySelector('#close').onclick=()=>dialog.close();
+dialog.addEventListener('close',()=>{
+ const type=dialog.dataset.mode;
+ if(type==='food')document.querySelector('#to-boat').hidden=false;
+ if(type==='zhu'&&sail.hidden){sail.hidden=false;stopAt(0);}
+ if(type==='wang'){document.querySelector('[data-info="plant"]').hidden=false;document.querySelector('.wang-portrait').classList.add('seen');}
+ if(type==='plant')document.querySelector('#to-results').hidden=false;
+});
+
+let stop=0;
+const boat=document.querySelector('.boat');
+const sail=document.querySelector('#sail');
+const boatStatus=document.querySelector('#boat-status');
+const boatControls=document.querySelector('#boat-controls');
+let dockTimer;
+const messages=['该点位：启航巡湖','该点位：观察水草长势','该点位：打捞查看萌发情况'];
+function stopAt(i){
+ stop=i;
+ clearTimeout(dockTimer);
+ const x=[3,32,59][i]+'%';
+ boat.style.setProperty('--stop',x);
+ boatControls.style.setProperty('--stop',x);
+ boatStatus.style.setProperty('--stop',x);
+ boatControls.append(sail);
+ if(i){boat.classList.remove('arc');void boat.offsetWidth;boat.classList.add('arc');}
+ boatStatus.hidden=true;
+ sail.disabled=true;
+ sail.textContent=i===0?'开船':i===2?'跟船去看草芽':'开往下一处';
+ const arrive=()=>{boatStatus.hidden=false;boatStatus.textContent=messages[i];sail.disabled=false;};
+ if(i===0||reduced.matches)arrive();else dockTimer=setTimeout(arrive,3650);
+}
+let guideTimer;
+function serve(name,pos){
+ dialog.close();
+ const tray=document.querySelector('.delivery');
+ tray.hidden=false;tray.classList.remove('served');void tray.offsetWidth;
+ const cup=tray.querySelector('.drink-art');
+ cup.style.setProperty('--pos',pos);
+ cup.style.setProperty('--slide',{'0%':'0%','50%':'-33.3333%','100%':'-66.6667%'}[pos]);
+ cup.setAttribute('aria-label',name+'插画');
+ const wishes={'美式':'愿你如湖风般清爽，日日从容。','拿铁':'愿这一杯暖意，陪你把日子过得柔软。','橙香冰咖啡':'愿你把今日的明亮，带进每一个明天。'};
+ tray.querySelector('p').textContent=name+'送到啦。'+wishes[name];
+ tray.classList.toggle('iced',name==='橙香冰咖啡');
+ tray.classList.add('served');
+ document.querySelector('#put-cup').focus();
+}
+document.querySelector('#put-cup').onclick=()=>{document.querySelector('.delivery').hidden=true;document.querySelector('#to-finale').hidden=false;document.querySelector('#to-finale').focus();};
+function lead(i,kind){
+ if(reduced.matches){go(i);return;}
+ if(kind==='scroll'){
+  clearTimeout(guideTimer);
+  const cover=pages[0],incoming=pages[1].querySelector('.scene').cloneNode();
+  incoming.className='roll-image';
+  cover.querySelectorAll('.roll-image,.roll-spindle').forEach(e=>e.remove());
+  const spindle=document.createElement('i');
+  spindle.className='roll-spindle fine';
+  spindle.setAttribute('aria-hidden','true');
+  cover.append(incoming,spindle);
+  let done=false;
+  const finish=()=>{
+    if(done)return;
+    done=true;
+    clearTimeout(guideTimer);
+    incoming.remove();
+    spindle.remove();
+    go(i);
+  };
+  incoming.addEventListener('animationend',finish,{once:true});
+  guideTimer=setTimeout(finish,2450);return;
+ }
+ if(kind==='drone'){go(i);return;}
+ if(kind==='scenery'){if(active===4&&i===5){const from=pages[4];from.classList.add('slow-forward');clearTimeout(guideTimer);guideTimer=setTimeout(()=>{go(i);requestAnimationFrame(()=>from.classList.remove('slow-forward'));},1750);}else scroller.scrollTo({left:i*scroller.clientWidth,behavior:'smooth'});return;}
+ if(active===1&&i===2){
+  clearTimeout(guideTimer);
+  const surface=pages[1],depth=pages[2];
+  const preview=depth.querySelector('.scene').cloneNode();
+  preview.className='dive-layer';
+  surface.querySelectorAll('.dive-layer,.dive-bird').forEach(x=>x.remove());
+  surface.classList.add('descending');surface.append(preview);
+  guideTimer=setTimeout(()=>{go(2);preview.remove();surface.classList.remove('descending');},2550);return;
+ }
+ document.querySelector('.journey')?.remove();clearTimeout(guideTimer);
+ const img=document.createElement('img');
+ img.className=kind==='boat'?'skiff-art':'journey';img.alt='';
+ img.src=embedded[kind==='boat'?'skiff.png':'gull.png'];
+ let moving=img;
+ if(kind==='boat'){
+  moving=document.createElement('div');
+  moving.className='journey ship skiff skiff-travel';
+  moving.setAttribute('aria-hidden','true');
+  const wake=document.createElement('div');
+  wake.className='skiff-wake';
+  wake.innerHTML='<i style="--height:16%;--delay:0s"></i><i style="--height:38%;--delay:-.58s"></i><i style="--height:58%;--delay:-1.1s"></i>';
+  moving.append(wake,img);
+ }
+ document.body.append(moving);
+ guideTimer=setTimeout(()=>{moving.remove();go(i);},kind==='boat'?5900:2700);
+}
+sail.onclick=()=>{if(sail.disabled)return;if(stop<2)stopAt(stop+1);else{boatStatus.hidden=true;boat.style.setProperty('--stop','105%');sail.hidden=true;sail.disabled=true;guideTimer=setTimeout(()=>go(4),reduced.matches?0:3650);}};
+document.querySelectorAll('[data-lead]').forEach(b=>b.onclick=()=>lead(Number(b.dataset.lead),b.dataset.guide));
+</script>
+<script id="taihu-audio">
+(()=>{
+ const Audio=window.AudioContext||window.webkitAudioContext;
+ if(!Audio)return;
+ let ctx,mix,fx,noise,enabled=false,playing=false,request=0;
+
+ const frequency=n=>440*2**((n-69)/12);
+ function prepare(){
+  ctx=new Audio();
+  mix=ctx.createGain();mix.gain.value=.55;mix.connect(ctx.destination);
+  fx=ctx.createGain();fx.gain.value=.24;fx.connect(mix);
+  noise=ctx.createBuffer(1,Math.ceil(ctx.sampleRate*1.6),ctx.sampleRate);
+  const data=noise.getChannelData(0);
+  for(let i=0;i<data.length;i++)data[i]=Math.random()*2-1;
+ }
+ function tone(bus,n,t,d,a,type='sine'){
+  const osc=ctx.createOscillator(),env=ctx.createGain();
+  osc.type=type;osc.frequency.value=frequency(n);
+  env.gain.setValueAtTime(.0001,t);
+  env.gain.exponentialRampToValueAtTime(a,t+Math.min(.105,d/3));
+  env.gain.exponentialRampToValueAtTime(.0001,t+d);
+  osc.connect(env);env.connect(bus);osc.start(t);osc.stop(t+d+.02);
+ }
+ function wash(t,d,from,to,a){
+  const source=ctx.createBufferSource(),filter=ctx.createBiquadFilter(),env=ctx.createGain();
+  source.buffer=noise;filter.type='lowpass';filter.Q.value=.7;
+  filter.frequency.setValueAtTime(from,t);filter.frequency.exponentialRampToValueAtTime(to,t+d);
+  env.gain.setValueAtTime(.0001,t);env.gain.exponentialRampToValueAtTime(a,t+d*.39);env.gain.exponentialRampToValueAtTime(.0001,t+d);
+  source.connect(filter);filter.connect(env);env.connect(fx);source.start(t);source.stop(t+d);
+ }
+ function stop(){
+  playing=false;
+  if(ctx&&ctx.state==='running')ctx.suspend().catch(()=>{});
+ }
+ async function start(){
+  const token=++request;
+  try{
+   if(!ctx)prepare();
+   await ctx.resume();
+   if(token!==request)return;
+   if(!enabled||document.hidden){stop();return;}
+   if(playing)return;
+   playing=true;
+  }catch{
+   if(token!==request)return;
+   stop();enabled=false;
+  }
+ }
+ document.addEventListener('visibilitychange',()=>{
+  if(document.hidden){request++;stop();}else if(enabled)start();
+ });
+ let lastCue=-Infinity;
+ function playCue(b){
+  if(!enabled||!playing||ctx.state!=='running')return;
+  if(ctx.currentTime-lastCue<.15)return;
+  lastCue=ctx.currentTime;
+  const t=ctx.currentTime+.022;
+  if(b.dataset.lead==='2'){wash(t,1.4,730,125,.16);tone(fx,43,t+.22,1.1,.085);return;}
+  if(b.id==='sail'||b.id==='to-boat'){
+   wash(t,1.1,680,200,.15);wash(t+.46,.82,470,145,.092);return;
+  }
+  if(b.dataset.page==='1'){wash(t,1.05,1050,320,.082);tone(fx,69,t+.26,.8,.046);return;}
+  if(b.classList.contains('drink')){
+   tone(fx,67,t+.48,.7,.043);tone(fx,72,t+.62,.74,.028);return;
+  }
+  if(b.classList.contains('eco-node')){tone(fx,69,t,.62,.045);tone(fx,74,t+.12,.62,.024);return;}
+  if(b.id==='compare'){wash(t,1.12,1300,330,.12);tone(fx,64,t+.12,.85,.046);return;}
+  if(b.id==='put-cup'){tone(fx,64,t,.68,.044);tone(fx,67,t+.14,.57,.018);return;}
+  if(b.id==='close'){tone(fx,60,t,.42,.029);return;}
+  if(b.dataset.info==='food'||b.dataset.info==='plant'){
+   tone(fx,64,t,.54,.037);tone(fx,69,t+.18,.64,.024);return;
+  }
+  if(b.dataset.page==='6'||b.dataset.page==='7'){wash(t,1.1,600,250,.063);tone(fx,62,t+.28,.72,.023);return;}
+  if(b.dataset.info||b.dataset.page)tone(fx,62,t,.52,.031);
+ }
+ document.addEventListener('click',event=>{
+  if(event.defaultPrevented)return;
+  const b=event.target.closest('button');
+  if(!b||b.disabled)return;
+  if(playing){playCue(b);return;}
+  enabled=true;
+  start().then(()=>playCue(b));
+ },true);
+})();
+</script></body></html>
