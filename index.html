@@ -158,26 +158,38 @@
 @keyframes lake-shimmer{from{opacity:.24;transform:translateX(-1.7%) skewX(-1deg)}to{opacity:.55;transform:translate(1.7%,.5%) skewX(1deg)}}@keyframes depth-light{from{opacity:.22;transform:rotate(-1.8deg)}to{opacity:.52;transform:rotate(1.8deg)}}
 @keyframes fish-bubble{0%,58%{opacity:0;transform:translate(0,0) scale(.45)}64%{opacity:.58}86%{opacity:.42}100%{opacity:0;transform:translate(var(--drift,-11px),-42px) scale(1.15)}}
 @media(prefers-reduced-motion:reduce){.ambient-water,.fish-breath{display:none!important}}
-</style><style id="wechat-landscape-frame">html.wechat-frame,html.wechat-frame body{margin:0;width:100%;height:100%;overflow:hidden;background:#092d43}html.wechat-frame body>:not(#landscape-view){display:none!important}#landscape-view{position:fixed;inset:auto;left:50%;top:50%;width:100vw;height:100vh;width:100dvw;height:100dvh;border:0;background:#092d43;transform:translate(-50%,-50%)}@media(orientation:portrait){#landscape-view{width:100vh;height:100vw;width:100dvh;height:100dvw;transform:translate(-50%,-50%) rotate(90deg)}}</style><script id="wechat-landscape-frame-script">
+</style><style id="wechat-landscape-frame">
+html.wechat-frame,html.wechat-frame body{margin:0;width:100%;height:100%;overflow:hidden;background:#092d43}
+html.wechat-frame body>:not(#landscape-view){display:none!important}
+#landscape-view{position:fixed;left:50%;top:50%;width:844px;height:390px;max-width:none;max-height:none;margin:0;border:0;background:#092d43;transform-origin:center;transform:translate(-50%,-50%) rotate(var(--turn,0deg)) scale(var(--fit,1))}
+</style><script id="wechat-landscape-frame-script">
 (()=>{
  const page=new URL(location.href);
- const portrait=matchMedia('(orientation: portrait)');
  if(page.searchParams.get('frame')==='landscape')return;
- function mount(){
-  if(!portrait.matches||document.querySelector('#landscape-view'))return;
-  document.documentElement.classList.add('wechat-frame');
-  const frame=document.createElement('iframe');
+ const root=document.documentElement;
+ root.classList.add('wechat-frame');
+ let frame;
+ function fit(){
+  if(!frame)return;
+  const width=root.clientWidth,height=root.clientHeight;
+  if(!width||!height)return;
+  const portrait=height>width;
+  const scale=Math.min((portrait?height:width)/844,(portrait?width:height)/390);
+  frame.style.setProperty('--fit',String(scale));
+  frame.style.setProperty('--turn',portrait?'90deg':'0deg');
+ }
+ document.addEventListener('DOMContentLoaded',()=>{
+  frame=document.createElement('iframe');
   frame.id='landscape-view';
   frame.title='水下护林员横版长卷';
   frame.allow='autoplay; fullscreen';
   page.searchParams.set('frame','landscape');
   frame.src=page.href;
   document.body.append(frame);
- }
- if(portrait.matches)document.documentElement.classList.add('wechat-frame');
- document.addEventListener('DOMContentLoaded',mount,{once:true});
- if(portrait.addEventListener)portrait.addEventListener('change',mount);
- else if(portrait.addListener)portrait.addListener(mount);
+  fit();
+ },{once:true});
+ addEventListener('resize',fit);
+ if(window.visualViewport)window.visualViewport.addEventListener('resize',fit);
 })();
 </script></head><body><div class="progress" aria-hidden="true"></div>
 <main class="scroll" aria-label="横向长卷">
